@@ -1,0 +1,34 @@
+{
+  "verifiedAtUtc": "2026-11-09T22:05:53Z",
+  "canonical": "https://www.snu.ac.kr/academics/resources/calendar",
+  "policy": "Specific named bots excluded; UniversityLifeCalendar matches User-agent:* Allow:/, verified by robots parser. No TLS verification disabled.",
+  "responses": [
+    {
+      "file": "snu-robots.txt",
+      "url": "https://www.snu.ac.kr/robots.txt",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1791,
+      "sha256": "c558e8e358a44efd1ec9a9103a3b0dc7259848b1c82c762c3e9d7cd707deae07",
+      "verifiedTransport": "JDK21 default HttpClient, normal certificate verification"
+    },
+    {
+      "file": "snu-2025.html",
+      "url": "https://www.snu.ac.kr/academics/resources/calendar?year=2025",
+      "method": "GET",
+      "status": 200,
+      "bytes": 114144,
+      "sha256": "bfe1e5204848b040c2f81ec2e42ae24c55fd2d6d90387ac11a142686ff3202e4",
+      "verifiedTransport": "JDK21 default HttpClient, normal certificate verification"
+    },
+    {
+      "file": "snu-2026.html",
+      "url": "https://www.snu.ac.kr/academics/resources/calendar?year=2026",
+      "method": "GET",
+      "status": 200,
+      "bytes": 113730,
+      "sha256": "3d922f30890515651f8b753ab489537157df7d7277df5953499a2a79685a77a9",
+      "verifiedTransport": "JDK21 default HttpClient, normal certificate verification"
+    }
+  ]
+}

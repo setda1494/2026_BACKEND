@@ -1,0 +1,14 @@
+<section class="panel weather-panel" aria-labelledby="weather-title">
+<div class="weather-heading"><div><h2 id="weather-title">학교 지역 날씨</h2><p class="muted">{{locationLabel}} · 캠퍼스의 정확한 위치와 다를 수 있어요.</p></div><a href="/weather" class="button">일주일 예보</a></div>
+{{^configured}}<p role="status">{{error}} <a href="/profile">학교 설정</a></p>{{/configured}}
+{{#configured}}
+{{#hasError}}<p class="weather-notice" role="status">{{error}}</p>{{/hasError}}
+{{#stale}}<p class="weather-notice">이전 조회 예보입니다. 최신 날씨와 다를 수 있어요.</p>{{/stale}}
+{{#available}}
+{{#today}}<div class="weather-today"><div><span class="muted">오늘 · {{date}}</span><h3>{{summary}}</h3><p>모델 현재 기온 <strong>{{current}}</strong></p></div><p>최저 {{low}} / 최고 {{high}}<br>강수 확률 {{rain}}</p></div>{{/today}}
+<div class="weather-days" aria-label="오늘부터 7일 예보">{{#days}}<article class="weather-day"><h3><time datetime="{{date}}">{{label}}</time></h3><p>{{summary}}</p><p><span class="weather-low">{{low}}</span> / <strong>{{high}}</strong></p><small>강수 {{rain}}</small></article>{{/days}}</div>
+{{/available}}
+{{^available}}<p role="status">표시할 예보가 없어요. 잠시 후 다시 확인해 주세요.</p>{{/available}}
+<p class="muted weather-credit">{{#hasUpdatedAt}}최근 조회 {{updatedAt}} · {{/hasUpdatedAt}}<a href="{{sourceUrl}}" target="_blank" rel="noopener noreferrer">{{sourceName}}</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a><br>기상청 직접 API가 아닌 지역 예보를 한국어로 표시합니다. 30분 간격으로 갱신하며, —는 미제공 정보입니다.</p>
+{{/configured}}
+</section>

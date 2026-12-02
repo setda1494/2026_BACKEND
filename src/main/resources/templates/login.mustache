@@ -1,0 +1,9 @@
+{{>partials/auth-header}}
+<h1>다시 만나 반가워요</h1><p class="muted">내 일정과 팀 프로젝트를 이어서 확인하세요.</p>
+{{#loginError}}<p class="alert" role="alert">이메일 또는 비밀번호를 확인해 주세요.</p>{{/loginError}}
+{{#loggedOut}}<p class="notice" role="status">로그아웃되었습니다.</p>{{/loggedOut}}
+{{#passwordResetFlag}}<p class="notice" role="status">비밀번호가 변경되어 기존 로그인이 종료되었습니다. 다시 로그인해 주세요.</p>{{/passwordResetFlag}}
+{{#registeredFlag}}<p class="notice" role="status">가입이 완료되었습니다. 로그인 후 프로필에서 복구 코드를 준비해 주세요.</p>{{/registeredFlag}}
+<form method="post" action="/login">{{>partials/csrf}}<label>이메일<input name="username" type="email" autocomplete="username" spellcheck="false" required maxlength="254" placeholder="student@example.com"></label><label>비밀번호<input name="password" type="password" autocomplete="current-password" required placeholder="비밀번호를 입력하세요"></label><button class="primary full">로그인</button></form>
+<div class="auth-links"><a href="/account/find-email">이메일 찾기</a><a href="/account/forgot-password">비밀번호 찾기</a></div><p class="auth-bottom">아직 계정이 없나요? <a href="/register">회원가입</a></p>
+{{>partials/auth-footer}}

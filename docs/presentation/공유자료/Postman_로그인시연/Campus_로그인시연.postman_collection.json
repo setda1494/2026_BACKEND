@@ -1,0 +1,571 @@
+{
+  "info": {
+    "name": "Campus 교수님 시연 — 세션과 JWT",
+    "description": "2026-12-02 운영 API 기준. 01 세션 → 02 JWT → 03 정리 순서. 업무 데이터 등록·수정·삭제와 메일 발송 요청은 없다. 모든 요청은 자동 리다이렉트 비활성. JWT 요청은 cookie jar 비활성. 환경의 계정 정보는 시연자가 로컬에만 입력한다.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "noauth"
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const base=pm.environment.get(\"base_url\");",
+          "if(base!==\"https://campus.setda1494.dev\") throw new Error(\"이 컬렉션은 Campus 운영 HTTPS 전용입니다.\");"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "01 세션 로그인 시연",
+      "item": [
+        {
+          "name": "S01 로그인 화면과 CSRF 준비",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{base_url}}/login",
+            "description": "CSRF 값을 자동 추출한다. Cookie jar를 켜 둔다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": false
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+                  "const match=pm.response.text().match(/name=\"_csrf\"\\s+value=\"([^\"]+)\"/);",
+                  "pm.test(\"CSRF hidden 필드\", () => pm.expect(Boolean(match)).to.eql(true));",
+                  "if(match) pm.environment.set(\"csrf_token\",match[1].replace(/&amp;/g,\"&\").replace(/&quot;/g,'\"').replace(/&#39;/g,\"'\"));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "S02 폼으로 세션 로그인",
+          "request": {
+            "method": "POST",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{base_url}}/login",
+            "description": "Body의 username은 이메일이다. 자동 리다이렉트를 끄고 302와 Set-Cookie를 확인한다.",
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                {
+                  "key": "username",
+                  "value": "{{demo_email}}",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "{{demo_password}}",
+                  "type": "text"
+                },
+                {
+                  "key": "_csrf",
+                  "value": "{{csrf_token}}",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": false
+          },
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if(!pm.environment.get(\"demo_email\") || !pm.environment.get(\"demo_password\")) throw new Error(\"선택한 환경의 demo_email, demo_password 로컬 값을 입력하세요.\");"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 302\", () => pm.response.to.have.status(302));",
+                  "pm.test(\"리다이렉트 경로\", () => pm.expect(new URL(pm.response.headers.get(\"Location\"), pm.environment.get(\"base_url\")).pathname).to.eql(\"/\"));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "S03 세션으로 보호 화면 조회",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{base_url}}/profile",
+            "description": "Authorization 헤더 없이 Cookie jar의 JSESSIONID로 조회한다. 로그인 후 새 CSRF를 받아 로그아웃에 사용한다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": false
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+                  "const match=pm.response.text().match(/name=\"_csrf\"\\s+value=\"([^\"]+)\"/);",
+                  "pm.test(\"CSRF hidden 필드\", () => pm.expect(Boolean(match)).to.eql(true));",
+                  "if(match) pm.environment.set(\"csrf_token\",match[1].replace(/&amp;/g,\"&\").replace(/&quot;/g,'\"').replace(/&#39;/g,\"'\"));",
+                  "pm.test(\"프로필 화면\",()=>pm.expect(pm.response.text()).to.include(\"내 프로필\"));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "S04 세션으로 일정 JSON 조회",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{base_url}}/api/calendar/events?start={{range_start}}&end={{range_end}}",
+            "description": "등록·수정 없이 기존 일정만 읽는다. 데이터가 없는 빈 배열도 정상이다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": false
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+                  "pm.test(\"일정 배열\",()=>pm.expect(Array.isArray(pm.response.json())).to.eql(true));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "S05 세션 쿠키는 JWT API를 대신하지 않음",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{base_url}}/api/auth/me",
+            "description": "세션 로그인 중이지만 Bearer 헤더 없이 JWT 전용 API를 호출하면 401이다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": false
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 401\", () => pm.response.to.have.status(401));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "S06 CSRF 포함 세션 로그아웃",
+          "request": {
+            "method": "POST",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{base_url}}/logout",
+            "description": "S03에서 받은 CSRF로 현재 세션을 종료한다.",
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                {
+                  "key": "_csrf",
+                  "value": "{{csrf_token}}",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": false
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 302\", () => pm.response.to.have.status(302));",
+                  "pm.test(\"리다이렉트 경로\", () => pm.expect(new URL(pm.response.headers.get(\"Location\"), pm.environment.get(\"base_url\")).pathname).to.eql(\"/login\"));",
+                  "pm.environment.unset(\"csrf_token\");"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "S07 로그아웃한 세션으로 보호 화면 재조회",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{base_url}}/profile",
+            "description": "로그아웃 뒤 보호 화면은 로그인으로 이동한다. 자동 리다이렉트를 꺼야 302가 보인다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": false
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 302\", () => pm.response.to.have.status(302));",
+                  "pm.test(\"리다이렉트 경로\", () => pm.expect(new URL(pm.response.headers.get(\"Location\"), pm.environment.get(\"base_url\")).pathname).to.eql(\"/login\"));"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02 JWT 로그인 시연",
+      "item": [
+        {
+          "name": "J01 JSON으로 JWT 발급",
+          "request": {
+            "method": "POST",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/api/auth/login",
+            "description": "JWT 폴더는 Disable cookie jar를 켜 세션 쿠키와 분리한다. 토큰은 다음 요청에 자동 연결한다.",
+            "body": {
+              "mode": "raw",
+              "raw": "{{jwt_login_body}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": true
+          },
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if(!pm.environment.get(\"demo_email\") || !pm.environment.get(\"demo_password\")) throw new Error(\"선택한 환경의 demo_email, demo_password 로컬 값을 입력하세요.\");",
+                  "pm.variables.set(\"jwt_login_body\",JSON.stringify({email:pm.environment.get(\"demo_email\"),password:pm.environment.get(\"demo_password\")}));"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+                  "const data=pm.response.json();",
+                  "pm.test(\"Bearer 형식\",()=>pm.expect(data.tokenType).to.eql(\"Bearer\"));",
+                  "pm.test(\"15분 만료\",()=>pm.expect(data.expiresIn).to.eql(900));",
+                  "pm.test(\"JWT 세 부분\",()=>pm.expect(typeof data.accessToken===\"string\" && data.accessToken.split(\".\").length===3).to.eql(true));",
+                  "pm.test(\"쿠키 발급 없음\",()=>pm.expect(Boolean(pm.response.headers.get(\"Set-Cookie\"))).to.eql(false));",
+                  "pm.test(\"응답 저장 금지\",()=>pm.expect(pm.response.headers.get(\"Cache-Control\")).to.include(\"no-store\"));",
+                  "if(pm.response.code===200 && data.accessToken) pm.environment.set(\"access_token\",data.accessToken);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "J02 JWT로 현재 계정 확인",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{access_token}}"
+              }
+            ],
+            "url": "{{base_url}}/api/auth/me",
+            "description": "Cookie jar 없이 Bearer JWT만 전송한다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": true
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+                  "const data=pm.response.json();",
+                  "pm.test(\"JWT 인증\",()=>pm.expect(data.authentication).to.eql(\"JWT\"));",
+                  "pm.test(\"요청한 계정\",()=>pm.expect(data.email).to.eql(pm.environment.get(\"demo_email\").trim().toLowerCase()));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "J03 JWT로 일정 JSON 조회",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{access_token}}"
+              }
+            ],
+            "url": "{{base_url}}/api/calendar/events?start={{range_start}}&end={{range_end}}",
+            "description": "같은 일정 API를 이번에는 JWT로 읽는다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": true
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+                  "pm.test(\"일정 배열\",()=>pm.expect(Array.isArray(pm.response.json())).to.eql(true));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "J04 JWT 누락 거부",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{base_url}}/api/auth/me",
+            "description": "토큰이 없으면 인증할 수 없다는 것을 확인한다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": true
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 401\", () => pm.response.to.have.status(401));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "J05 변조한 JWT 거부",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{tampered_token}}"
+              }
+            ],
+            "url": "{{base_url}}/api/auth/me",
+            "description": "서명의 첫 글자만 바꿔 변조한다. 원래 JWT는 유지하고 변조 요청은 401이어야 한다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": true
+          },
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const token=pm.environment.get(\"access_token\");",
+                  "if(!token) throw new Error(\"J01을 먼저 실행하세요.\");",
+                  "const parts=token.split(\".\");parts[2]=(parts[2][0]===\"A\"?\"B\":\"A\")+parts[2].slice(1);",
+                  "pm.environment.set(\"tampered_token\",parts.join(\".\"));"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 401\", () => pm.response.to.have.status(401));",
+                  "pm.environment.unset(\"tampered_token\");"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "J06 JWT 로그아웃과 폐기",
+          "request": {
+            "method": "POST",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{access_token}}"
+              }
+            ],
+            "url": "{{base_url}}/api/auth/logout",
+            "description": "현재 JWT를 서버 폐기 목록에 넣는다. 재사용 거부를 보이기 위해 다음 요청까지 로컬에 잠시 보관한다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": true
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 204\", () => pm.response.to.have.status(204));",
+                  "if(pm.response.code===204) {pm.environment.set(\"revoked_token\",pm.environment.get(\"access_token\"));pm.environment.unset(\"access_token\");}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "J07 로그아웃한 JWT 재사용 거부",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{revoked_token}}"
+              }
+            ],
+            "url": "{{base_url}}/api/auth/me",
+            "description": "동일 JWT를 다시 보내 401을 확인한 뒤 환경에서 지운다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": true
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 401\", () => pm.response.to.have.status(401));",
+                  "pm.environment.unset(\"revoked_token\");"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03 시연 후 정리",
+      "item": [
+        {
+          "name": "C01 시연 후 로컬 변수 정리",
+          "request": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [],
+            "url": "{{base_url}}/login",
+            "description": "시연이 끝난 뒤 자격 정보와 인증 값을 로컬 환경에서 지운다. 다음 시연에서는 계정 정보를 다시 입력한다."
+          },
+          "protocolProfileBehavior": {
+            "followRedirects": false,
+            "disableCookies": true
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+                  "[\"demo_email\",\"demo_password\",\"csrf_token\",\"access_token\",\"tampered_token\",\"revoked_token\"].forEach(key=>pm.environment.unset(key));"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+$kind: http-request
+description: S03에서 받은 CSRF로 현재 세션을 종료한다.
+url: "{{base_url}}/logout"
+method: POST
+body:
+  type: urlencoded
+  content:
+    _csrf: "{{csrf_token}}"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 302", () => pm.response.to.have.status(302));
+      pm.test("리다이렉트 경로", () => pm.expect(new URL(pm.response.headers.get("Location"), pm.environment.get("base_url")).pathname).to.eql("/login"));
+      pm.environment.unset("csrf_token");
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: false
+order: 6000

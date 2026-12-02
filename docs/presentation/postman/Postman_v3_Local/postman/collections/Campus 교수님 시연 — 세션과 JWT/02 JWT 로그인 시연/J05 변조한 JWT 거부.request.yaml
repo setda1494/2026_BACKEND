@@ -1,0 +1,25 @@
+$kind: http-request
+description: 서명의 첫 글자만 바꿔 변조한다. 원래 JWT는 유지하고 변조 요청은 401이어야 한다.
+url: "{{base_url}}/api/auth/me"
+method: GET
+headers:
+  Authorization: Bearer {{tampered_token}}
+auth:
+  type: noauth
+scripts:
+  - type: beforeRequest
+    code: |-
+      const token=pm.environment.get("access_token");
+      if(!token) throw new Error("J01을 먼저 실행하세요.");
+      const parts=token.split(".");parts[2]=(parts[2][0]==="A"?"B":"A")+parts[2].slice(1);
+      pm.environment.set("tampered_token",parts.join("."));
+    language: text/javascript
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 401", () => pm.response.to.have.status(401));
+      pm.environment.unset("tampered_token");
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: true
+order: 5000

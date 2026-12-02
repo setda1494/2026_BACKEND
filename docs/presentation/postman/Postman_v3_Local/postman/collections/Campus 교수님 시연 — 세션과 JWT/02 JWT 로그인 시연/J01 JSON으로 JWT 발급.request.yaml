@@ -1,0 +1,32 @@
+$kind: http-request
+description: JWT 폴더는 Disable cookie jar를 켜 세션 쿠키와 분리한다. 토큰은 다음 요청에 자동 연결한다.
+url: "{{base_url}}/api/auth/login"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{{jwt_login_body}}"
+auth:
+  type: noauth
+scripts:
+  - type: beforeRequest
+    code: |-
+      if(!pm.environment.get("demo_email") || !pm.environment.get("demo_password")) throw new Error("선택한 환경의 demo_email, demo_password 로컬 값을 입력하세요.");
+      pm.variables.set("jwt_login_body",JSON.stringify({email:pm.environment.get("demo_email"),password:pm.environment.get("demo_password")}));
+    language: text/javascript
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 200", () => pm.response.to.have.status(200));
+      const data=pm.response.json();
+      pm.test("Bearer 형식",()=>pm.expect(data.tokenType).to.eql("Bearer"));
+      pm.test("15분 만료",()=>pm.expect(data.expiresIn).to.eql(900));
+      pm.test("JWT 세 부분",()=>pm.expect(typeof data.accessToken==="string" && data.accessToken.split(".").length===3).to.eql(true));
+      pm.test("쿠키 발급 없음",()=>pm.expect(Boolean(pm.response.headers.get("Set-Cookie"))).to.eql(false));
+      pm.test("응답 저장 금지",()=>pm.expect(pm.response.headers.get("Cache-Control")).to.include("no-store"));
+      if(pm.response.code===200 && data.accessToken) pm.environment.set("access_token",data.accessToken);
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: true
+order: 1000

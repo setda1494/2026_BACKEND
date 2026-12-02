@@ -1,0 +1,125 @@
+{
+  "note": "Bounded actual official HTTP responses. No login/API key/captcha bypass. Saved timestamps are filesystem capture timestamps, not university event publication timestamps. robots allows targeted paths; does not grant a blanket copyright license.",
+  "responses": [
+    {
+      "file": "dongyang-2026.html",
+      "method": "GET",
+      "url": "https://www.dongyang.ac.kr/dongyang/71/subview.do",
+      "requestBody": null,
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T05:24:41.315818+00:00",
+      "sha256": "a8fd1ba2333d73742a2b4e21f4b5d82caab652b14e133989a1f6253bbfb745dd",
+      "bytes": 233663
+    },
+    {
+      "file": "dongyang-year-2025.html",
+      "method": "POST",
+      "url": "https://www.dongyang.ac.kr/haksaSchdule/dongyang/yearSchdul.do",
+      "requestBody": "kind=&year=2025",
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T05:25:08.818194+00:00",
+      "sha256": "7d9007a0c516088ead9a740d748095b7d44a9655a2ead108d702536100632a83",
+      "bytes": 115057
+    },
+    {
+      "file": "yonsei-2026.html",
+      "method": "GET",
+      "url": "https://www.yonsei.ac.kr/sc/272/subview.do",
+      "requestBody": null,
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T05:24:41.416643+00:00",
+      "sha256": "011c4a4f113c09a930dbb2a9bccaf889ed4b8502baeeb80a3f2519ee05579645",
+      "bytes": 98128
+    },
+    {
+      "file": "yonsei-year-2026.html",
+      "method": "POST",
+      "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/yearSchdul.do",
+      "requestBody": "kind=&year=2026",
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T05:25:08.876828+00:00",
+      "sha256": "34ed88b85cef9070f541afed8942aea8c4d452f70ef12b4c72d4e0ed3b5c2177",
+      "bytes": 39293
+    },
+    {
+      "file": "korea-2026.html",
+      "method": "GET",
+      "url": "https://www.korea.ac.kr/ko/461/subview.do",
+      "requestBody": null,
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T05:24:41.541821+00:00",
+      "sha256": "7c5f7d2c91a80abc96c5b02fc9f1279ff63f2a4cb832c33ff3e52d008118b666",
+      "bytes": 108362
+    },
+    {
+      "file": "korea-year-2026.html",
+      "method": "POST",
+      "url": "https://www.korea.ac.kr/schdulMng/ko/5/yearSchdul.do",
+      "requestBody": "kind=&year=2026&schdulType=YEAR",
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T05:25:45.681415+00:00",
+      "sha256": "dc964075fd4d5be92eb7d7bf77c439168cddc66deaa8b6b83997a1bb5c3a8f18",
+      "bytes": 28213
+    },
+    {
+      "file": "national-universities-2025.json",
+      "method": "GET",
+      "url": "https://www.data.go.kr/download/standard.json?publicDataPk=15107736&colNmList=SCHL_NM&colNmList=SCHL_ENG_NM&colNmList=MAINBRANCH_NM&colNmList=UNIV_SE_NM&colNmList=SCHL_SE_NM&colNmList=FNDN_FORM_SE_NM&colNmList=CTPV_CD&colNmList=CTPV_NM&colNmList=LCTN_ROAD_NM_ADDR&colNmList=LCTN_LOTNO_ADDR&colNmList=STR_NM_ZIP&colNmList=LCTN_ZIP&colNmList=HMPG_ADDR&colNmList=RPRS_TEL_NO&colNmList=RPRS_FXNO&colNmList=FNDN_YMD&colNmList=CRTR_YR&colNmList=CRTR_YMD&totalCount=1995&svcTableNm=tn_pubr_public_univ_info_svc&perPage=10000&page=1",
+      "requestBody": null,
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T15:24:33.033530+00:00",
+      "sha256": "7865cee7fdc1ebddb7099eef2c138a4c61a15003cf5656c59ef2fa904ed370f0",
+      "bytes": 1196308
+    },
+    {
+      "file": "national-universities-download-header.json",
+      "method": "GET",
+      "url": "https://www.data.go.kr/download/columList.json?pk=15107736&ext=JSON",
+      "requestBody": null,
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T15:24:33.033826+00:00",
+      "sha256": "9e70f5aec6cc971a94926cd435c4e5704937003c095c679124a1881b3f6771bf",
+      "bytes": 5707
+    },
+    {
+      "file": "dongyang-robots.txt",
+      "method": "GET",
+      "url": "https://www.dongyang.ac.kr/robots.txt",
+      "requestBody": null,
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T05:25:25.509416+00:00",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+      "bytes": 23
+    },
+    {
+      "file": "yonsei-robots.txt",
+      "method": "GET",
+      "url": "https://www.yonsei.ac.kr/robots.txt",
+      "requestBody": null,
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T05:25:25.531965+00:00",
+      "sha256": "ae190dbcdc82b3f31276448b9698d9bf8413a8b8e1fb5d99e6e4ff62de8f8c43",
+      "bytes": 306
+    },
+    {
+      "file": "korea-robots.txt",
+      "method": "GET",
+      "url": "https://www.korea.ac.kr/robots.txt",
+      "requestBody": null,
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T05:25:25.582700+00:00",
+      "sha256": "b288f07d40f0aa927ac4ea41e1a21fa198e81ca329f2cb2f64c095b73df8b27b",
+      "bytes": 94
+    },
+    {
+      "file": "data-robots.txt",
+      "method": "GET",
+      "url": "https://www.data.go.kr/robots.txt",
+      "requestBody": null,
+      "httpStatus": 200,
+      "savedAtUtc": "2026-11-09T05:25:25.637328+00:00",
+      "sha256": "03f90cb10e1469c23d5a4e8fe367aa3d46d6b9b842c32c2231bbc064f3fff4e8",
+      "bytes": 177
+    }
+  ]
+}

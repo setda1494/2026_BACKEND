@@ -1,0 +1,7 @@
+<section class="panel calendar-school" aria-label="학교 학사일정 연동 정보">
+{{#selected}}<div class="section-heading"><h2>{{universityName}}</h2><span class="tag">{{supportLabel}}</span></div>
+{{#hasSynced}}<p class="muted">마지막 정상 동기화: {{lastSuccessfulSyncAt}}</p>{{/hasSynced}}{{^hasSynced}}<p class="muted">아직 정상 동기화된 일정이 없습니다.</p>{{/hasSynced}}
+{{#manualFallback}}<p>현재 연동 상태를 확인해 주세요. 자동 연동이 제공되지 않는 학교는 공식 안내를 확인하고 일정을 직접 등록할 수 있습니다.</p>{{/manualFallback}}
+{{#hasOfficialUrl}}<a href="{{officialUrl}}">학교 공식 학사일정·홈페이지</a>{{/hasOfficialUrl}}
+{{/selected}}{{^selected}}<h2>내 학교의 중요한 날</h2><p class="muted">학교를 선택하면 연동 지원 여부와 공식 학사일정을 확인할 수 있어요.</p><a class="button" href="/profile">프로필에서 학교 선택</a>{{/selected}}
+</section>

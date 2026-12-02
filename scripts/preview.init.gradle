@@ -1,0 +1,7 @@
+allprojects {
+    afterEvaluate {
+        tasks.matching { it.name == 'bootJar' }.configureEach {
+            archiveFileName.set('university-life-platform-ui-preview.jar')
+        }
+    }
+}

@@ -1,0 +1,16 @@
+$kind: http-request
+description: 시연이 끝난 뒤 자격 정보와 인증 값을 로컬 환경에서 지운다. 다음 시연에서는 계정 정보를 다시 입력한다.
+url: "{{base_url}}/login"
+method: GET
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 200", () => pm.response.to.have.status(200));
+      ["demo_email","demo_password","csrf_token","access_token","tampered_token","revoked_token"].forEach(key=>pm.environment.unset(key));
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: true
+order: 1000

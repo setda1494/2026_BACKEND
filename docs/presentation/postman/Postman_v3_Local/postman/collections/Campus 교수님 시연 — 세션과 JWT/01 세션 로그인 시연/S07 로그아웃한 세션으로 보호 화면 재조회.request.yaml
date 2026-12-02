@@ -1,0 +1,16 @@
+$kind: http-request
+description: 로그아웃 뒤 보호 화면은 로그인으로 이동한다. 자동 리다이렉트를 꺼야 302가 보인다.
+url: "{{base_url}}/profile"
+method: GET
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 302", () => pm.response.to.have.status(302));
+      pm.test("리다이렉트 경로", () => pm.expect(new URL(pm.response.headers.get("Location"), pm.environment.get("base_url")).pathname).to.eql("/login"));
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: false
+order: 7000

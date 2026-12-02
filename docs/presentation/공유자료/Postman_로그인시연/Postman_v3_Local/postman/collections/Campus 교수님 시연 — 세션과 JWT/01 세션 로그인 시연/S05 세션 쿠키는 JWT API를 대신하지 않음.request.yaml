@@ -1,0 +1,14 @@
+$kind: http-request
+description: 세션 로그인 중이지만 Bearer 헤더 없이 JWT 전용 API를 호출하면 401이다.
+url: "{{base_url}}/api/auth/me"
+method: GET
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: pm.test("HTTP 401", () => pm.response.to.have.status(401));
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: false
+order: 5000

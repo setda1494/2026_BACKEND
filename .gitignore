@@ -1,0 +1,15 @@
+/.tools/
+/.gradle/
+/.gradle-user-home/
+/build/
+/data/
+/output/
+.env
+.DS_Store
+*.log
+.idea/
+__pycache__/
+*.pyc
+/.runtime/
+.env.*
+!.env.example

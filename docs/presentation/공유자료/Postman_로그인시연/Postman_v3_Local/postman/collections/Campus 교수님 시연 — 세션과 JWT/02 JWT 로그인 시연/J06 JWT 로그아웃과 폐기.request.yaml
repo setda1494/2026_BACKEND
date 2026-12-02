@@ -1,0 +1,18 @@
+$kind: http-request
+description: 현재 JWT를 서버 폐기 목록에 넣는다. 재사용 거부를 보이기 위해 다음 요청까지 로컬에 잠시 보관한다.
+url: "{{base_url}}/api/auth/logout"
+method: POST
+headers:
+  Authorization: Bearer {{access_token}}
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 204", () => pm.response.to.have.status(204));
+      if(pm.response.code===204) {pm.environment.set("revoked_token",pm.environment.get("access_token"));pm.environment.unset("access_token");}
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: true
+order: 6000

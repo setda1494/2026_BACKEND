@@ -1,0 +1,25 @@
+$kind: http-request
+description: Body의 username은 이메일이다. 자동 리다이렉트를 끄고 302와 Set-Cookie를 확인한다.
+url: "{{base_url}}/login"
+method: POST
+body:
+  type: urlencoded
+  content:
+    username: "{{demo_email}}"
+    password: "{{demo_password}}"
+    _csrf: "{{csrf_token}}"
+auth:
+  type: noauth
+scripts:
+  - type: beforeRequest
+    code: if(!pm.environment.get("demo_email") || !pm.environment.get("demo_password")) throw new Error("선택한 환경의 demo_email, demo_password 로컬 값을 입력하세요.");
+    language: text/javascript
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 302", () => pm.response.to.have.status(302));
+      pm.test("리다이렉트 경로", () => pm.expect(new URL(pm.response.headers.get("Location"), pm.environment.get("base_url")).pathname).to.eql("/"));
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: false
+order: 2000

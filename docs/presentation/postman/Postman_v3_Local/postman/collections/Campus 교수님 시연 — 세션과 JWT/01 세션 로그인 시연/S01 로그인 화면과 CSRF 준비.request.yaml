@@ -1,0 +1,18 @@
+$kind: http-request
+description: CSRF 값을 자동 추출한다. Cookie jar를 켜 둔다.
+url: "{{base_url}}/login"
+method: GET
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 200", () => pm.response.to.have.status(200));
+      const match=pm.response.text().match(/name="_csrf"\s+value="([^"]+)"/);
+      pm.test("CSRF hidden 필드", () => pm.expect(Boolean(match)).to.eql(true));
+      if(match) pm.environment.set("csrf_token",match[1].replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'"));
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: false
+order: 1000

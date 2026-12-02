@@ -1,0 +1,20 @@
+name: Campus 운영 시연 (계정 값 비어 있음)
+values:
+  - key: base_url
+    value: 'https://campus.setda1494.dev'
+  - key: demo_email
+    value: ''
+  - key: demo_password
+    value: ''
+  - key: csrf_token
+    value: ''
+  - key: access_token
+    value: ''
+  - key: tampered_token
+    value: ''
+  - key: revoked_token
+    value: ''
+  - key: range_start
+    value: '2026-12-01'
+  - key: range_end
+    value: '2026-12-03'

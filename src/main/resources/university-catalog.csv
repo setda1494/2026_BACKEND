@@ -1,0 +1,443 @@
+catalogKey,officialCode,name,campusName,region,officialWebsite,calendarSourceUrl,schoolType
+public-947ff469b1d2891cc60141e2,,ICT폴리텍대학,본교,경기도,https://www.ict.ac.kr,,COLLEGE
+public-3457cbf7f7894d14907562a1,,가야대학교,고령 · 제2캠퍼,경상북도,https://www.kaya.ac.kr,,UNIV
+public-74e5887ca88763c4fd12bf99,,가야대학교,김해 · 본교,경상남도,https://www.kaya.ac.kr,,UNIV
+public-c58a5fa4c2f6f1ec26e67e87,,가천대학교,본교,경기도,https://www.gachon.ac.kr,,UNIV
+public-fd615b257de4577b9e56c9cb,,가톨릭관동대학교,본교,강원특별자치도,https://www.cku.ac.kr,,UNIV
+public-92bced0fc58b1f1dfe0d033e,,가톨릭꽃동네대학교,본교,충청북도,https://www.kkot.ac.kr,,UNIV
+public-f290a513bc981fdcdc9ed12a,,가톨릭대학교,본교,경기도,https://www.catholic.ac.kr,,UNIV
+public-a5ce96b094cf3c5ecc3ae53f,,가톨릭대학교,제2캠퍼,서울특별시,https://www.catholic.ac.kr,,UNIV
+public-5f18560b72a2d3af149e5c91,,가톨릭대학교,제3캠퍼,서울특별시,https://www.catholic.ac.kr,,UNIV
+public-2747393694199c2f905a71b7,,가톨릭상지대학교,본교,경상북도,https://www.csj.ac.kr,,COLLEGE
+public-17c72aea33feb03d7d6dccb0,,감리교신학대학교,본교,서울특별시,https://www.mtu.ac.kr,,UNIV
+public-820993c7384c100e607292c7,,강남대학교,본교,경기도,https://www.kangnam.ac.kr,,UNIV
+public-92b7a40eadbf0e3ef785528f,,강동대학교,본교,충청북도,https://www.gangdong.ac.kr,,COLLEGE
+public-21517101707f7927367c147e,,강릉영동대학교,본교,강원특별자치도,https://www.gyu.ac.kr,,COLLEGE
+public-379931825e9860272706ff21,,강서대학교,본교,서울특별시,https://gangseo.ac.kr,,UNIV
+public-ef748fd48f7d9899c383480e,,강원관광대학교,본교,강원특별자치도,https://www.kt.ac.kr,,COLLEGE
+public-55d036926cc7838087587f2f,,강원대학교,본교,강원특별자치도,https://www.kangwon.ac.kr,,UNIV
+public-db96c1c38b0de376925d6238,,강원대학교,제2캠퍼,강원특별자치도,https://www.kangwon.ac.kr,,UNIV
+public-d840df270b7e6de705bcdf9f,,강원도립대학교,본교,강원특별자치도,https://www.gw.ac.kr,,COLLEGE
+public-7eb7a0c693d1f0a4f2fc9582,,거제대학교,본교,경상남도,https://www.koje.ac.kr,,COLLEGE
+public-d62b028b8e5160e247ef838c,,건국대학교,글로컬 · 분교,충청북도,https://www.kku.ac.kr,,UNIV
+public-a46d52684d727f3c1d30380f,,건국대학교,본교,서울특별시,https://www.konkuk.ac.kr,,UNIV
+public-1436f4270a6e168405e8e669,,건양대학교,본교,충청남도,https://www.konyang.ac.kr,,UNIV
+public-2c50bb881d34b282bec29e71,,건양대학교,제2캠퍼,대전광역시,https://www.konyang.ac.kr,,UNIV
+public-cc919c6d88e36ddb91274137,,건양사이버대학교,본교,대전광역시,https://www.kycu.ac.kr,,UNIV
+public-89dd14b55a8ff047c527d4a4,,경기과학기술대학교,본교,경기도,https://www.gtec.ac.kr,,COLLEGE
+public-02a58faebcdb6ad8babd16e8,,경기대학교,본교,경기도,https://www.kyonggi.ac.kr,,UNIV
+public-5932aa63e779260e03e9c803,,경기대학교,제2캠퍼,서울특별시,https://www.kyonggi.ac.kr,,UNIV
+public-828ce25301411579a4bb9608,,경남과학기술대학교,본교,경상남도,https://www.gntech.ac.kr,,UNIV
+public-0e303d3e06aff922d9243eac,,경남대학교,본교,경상남도,https://www.kyungnam.ac.kr,,UNIV
+public-7026a83c5ad506246612221d,,경남도립거창대학,본교,경상남도,https://www.gc.ac.kr,,COLLEGE
+public-ad40e88463c8bec9886c5c94,,경남도립남해대학,본교,경상남도,https://www.namhae.ac.kr,,COLLEGE
+public-cc6fc6815037fd4456ef2fb5,,경남정보대학교,본교,부산광역시,https://www.kit.ac.kr,,COLLEGE
+public-8c9e67b29acd5b3c6241fc91,,경동대학교,본교,강원특별자치도,https://www.kduniv.ac.kr,,UNIV
+public-6d7e3b3269dfe2bd76526cfd,,경동대학교,제2캠퍼,강원특별자치도,https://www.kduniv.ac.kr,,UNIV
+public-e35727e8ceb69625114879a7,,경동대학교,제3캠퍼,강원특별자치도,https://www.kduniv.ac.kr,,UNIV
+public-cd42a9edcd2b003c4b7705ae,,경동대학교,제4캠퍼,경기도,https://www.kduniv.ac.kr,,UNIV
+public-89d10ae1564e93dd9deb0377,,경민대학교,본교,경기도,https://www.kyungmin.ac.kr,,COLLEGE
+public-987602526339108d2b1700b2,,경복대학교,본교,경기도,https://www.kbu.ac.kr,,COLLEGE
+public-798f64eda2cc400df854ffdf,,경북과학대학교,본교,경상북도,https://www.kbsu.ac.kr,,COLLEGE
+public-a4eabc67a0194135cb7f30c0,,경북대학교,본교,대구광역시,https://www.knu.ac.kr,,UNIV
+public-6ab76407fa47f967d7685fd7,,경북도립대학교,본교,경상북도,https://www.gpc.ac.kr,,COLLEGE
+public-314a9949c1e7c2c0e458ac1d,,경북보건대학교,본교,경상북도,https://www.gch.ac.kr,,COLLEGE
+public-0b78e91fcc75455fb2343584,,경북전문대학교,본교,경상북도,https://www.kbc.ac.kr,,COLLEGE
+public-fbf154f59a0a9fdaf4563e7f,,경상국립대학교,본교,경상남도,https://www.gnu.ac.kr,,UNIV
+public-7bdf584a2eab69e7d6d58f4b,,경성대학교,본교,부산광역시,https://www.ks.ac.kr,,UNIV
+public-c9bd298dc3b519adc6086c29,,경운대학교,본교,경상북도,https://www.ikw.ac.kr,,UNIV
+public-64a8fa274583d5fff62cbfe5,,경운대학교(산업대),본교,경상북도,https://www.ikw.ac.kr,,UNIV
+public-08a6509cca2b1e2602c164cb,,경인교육대학교,본교,인천광역시,https://www.ginue.ac.kr,,UNIV
+public-e00728b0a5b6dddcc1c53a0a,,경인교육대학교,제2캠퍼,경기도,https://www.ginue.ac.kr,,UNIV
+public-3aeefcb401cd3176567c2dba,,경인여자대학교,본교,인천광역시,https://www.kiwu.ac.kr,,COLLEGE
+public-0d0e6185932052cf5bec8421,,경일대학교,본교,경상북도,https://www.kiu.ac.kr,,UNIV
+public-cb9b055358838e95ac28fc94,,경희대학교,본교,서울특별시,https://www.khu.ac.kr,,UNIV
+public-05dae144bf67d378d9e5888c,,경희사이버대학교,본교,서울특별시,https://www.khcu.ac.kr,,UNIV
+public-20561369f6003d9b1d1c11ca,,계명대학교,본교,대구광역시,https://www.kmu.ac.kr,,UNIV
+public-2474b245b1e1ae1189389459,,계명문화대학교,본교,대구광역시,https://www.kmcu.ac.kr,,COLLEGE
+public-fac9a239802a167d8db61418,,계원예술대학교,본교,경기도,https://www.kaywon.ac.kr,,COLLEGE
+korea-seoul,,고려대학교,서울캠퍼스,서울특별시,https://www.korea.ac.kr,,UNIV
+public-37196f8d8ae476511062a47e,,고려대학교,세종 · 분교,세종특별자치시,https://sejong.korea.ac.kr,,UNIV
+public-114d994ce0fe4569e0e5209f,,고려사이버대학교,본교,서울특별시,https://www.koreacu.ac.kr,,UNIV
+public-41ff6229b48ba0e17c7ec07a,,고신대학교,본교,부산광역시,https://www.kosin.ac.kr,,UNIV
+public-2b9893c6a5ad688093bdd64d,,공주교육대학교,본교,충청남도,https://www.gjue.ac.kr,,UNIV
+public-4a73a9d50591888b2a0abc39,,광신대학교,본교,광주광역시,https://www.kwangshin.ac.kr,,UNIV
+public-ca233004c3cb74ce4c72ed78,,광양보건대학교,본교,전라남도,https://www.gy.ac.kr,,COLLEGE
+public-d50d578fb6e07f8fa5b648ad,,광운대학교,본교,서울특별시,https://www.kw.ac.kr,,UNIV
+public-61f64134f6601fa6b8f37efd,,광주가톨릭대학교,본교,전라남도,https://www.gjc.ac.kr,,UNIV
+public-bbce0e671a889ba73707eddb,,광주과학기술원,본교,광주광역시,https://www.gist.ac.kr,,UNIV
+public-ab43900e513b4d848f916afe,,광주교육대학교,본교,광주광역시,https://www.gnue.ac.kr,,UNIV
+public-108d8980eb32d3d8cb8b9878,,광주대학교,본교,광주광역시,https://www.gwangju.ac.kr,,UNIV
+public-27c3f1d3d753377449c03629,,광주보건대학교,본교,광주광역시,https://www.ghu.ac.kr,,COLLEGE
+public-8d32311e03e67943ff2e1769,,광주여자대학교,본교,광주광역시,https://www.kwu.ac.kr,,UNIV
+public-96c6b09750ebefdda948179d,,구미대학교,본교,경상북도,https://www.gumi.ac.kr,,COLLEGE
+public-63089d6ff51f0268c1986b93,,구세군사관학교,본교,경기도,,,COLLEGE
+public-147f36f645d1d1b3c5946baa,,국립강릉원주대학교,본교,강원특별자치도,https://www.gwnu.ac.kr,,UNIV
+public-b57b3677a80babfe9a9cd7f6,,국립강릉원주대학교,제2캠퍼,강원특별자치도,https://www.gwnu.ac.kr,,UNIV
+public-3fd5d30d4b59ba2c4ca28136,,국립경국대학교,본교,경상북도,https://www.andong.ac.kr,,UNIV
+public-391c1427742cb0b2f196e778,,국립공주대학교,본교,충청남도,https://www.kongju.ac.kr,,UNIV
+public-81a2d579c3c904decd83f254,,국립군산대학교,본교,전북특별자치도,https://www.kunsan.ac.kr,,UNIV
+public-bfb9df6e80627a13659f9a42,,국립금오공과대학교,본교,경상북도,https://www.kumoh.ac.kr,,UNIV
+public-2afa82606191b7079e92089b,,국립목포대학교,본교,전라남도,https://www.mokpo.ac.kr,,UNIV
+public-cb12a0871634f266c0a9120d,,국립목포해양대학교,본교,전라남도,https://www.mmu.ac.kr,,UNIV
+public-aeb78f6d7f2eb1c12dad6f53,,국립부경대학교,본교,부산광역시,https://www.pknu.ac.kr,,UNIV
+public-c0644e2234c71c8c18c99342,,국립순천대학교,본교,전라남도,https://www.scnu.ac.kr,,UNIV
+public-030835718f45bccaa319b709,,국립창원대학교,거창캠퍼스 · 제2캠퍼,경상남도,https://www.changwon.ac.kr,,UNIV
+public-8e190ef4964a27d2c8dd2e0b,,국립창원대학교,남해캠퍼스 · 제3캠퍼,경상남도,https://www.changwon.ac.kr,,UNIV
+public-e01701063da4d334a64eba87,,국립창원대학교,본교,경상남도,https://www.changwon.ac.kr,,UNIV
+public-6438d3d8f956630d25d61193,,국립한국교통대학교,본교,충청북도,https://www.ut.ac.kr,,UNIV
+public-99a7c8cc765af7ff164ee9d2,,국립한국해양대학교,본교,부산광역시,https://www.kmou.ac.kr,,UNIV
+public-8798af7cd8ab4b188b6598e6,,국립한밭대학교,본교,대전광역시,https://www.hanbat.ac.kr,,UNIV
+public-9e32a2c5617229df64ba96e3,,국민대학교,본교,서울특별시,https://www.kookmin.ac.kr,,UNIV
+public-d8bf5931da9ac2ec493ae3d7,,국제대학교,본교,경기도,https://www.kookje.ac.kr,,COLLEGE
+public-12cf69f34b87d11cffcf88cf,,국제사이버대학교,본교,경기도,https://www.gjcu.ac.kr,,UNIV
+public-5ad06a85ff7ceffb72205dac,,군산간호대학교,본교,전북특별자치도,https://www.kcn.ac.kr,,COLLEGE
+public-b68ce71000e0a0c08732d32b,,군장대학교,본교,전북특별자치도,https://www.kunjang.ac.kr,,COLLEGE
+public-49e792a59f1f3b1fdfee7b22,,극동대학교,본교,충청북도,https://www.kdu.ac.kr,,UNIV
+public-6f71966c2f905663e53f592f,,글로벌사이버대학교,본교,충청남도,https://www.global.ac.kr,,UNIV
+public-88bea474fe0320be67970d9f,,금강대학교,본교,충청남도,https://www.ggu.ac.kr,,UNIV
+public-affff8af78f90ec29d71f6e2,,기독간호대학교,본교,광주광역시,https://ccn.ac.kr,,COLLEGE
+public-892b76802701491e8d56b0ae,,김천대학교,본교,경상북도,https://www.gimcheon.ac.kr,,UNIV
+public-98eb1952186a2909f8c8fc64,,김포대학교,본교,경기도,https://ukp.ac.kr,,COLLEGE
+public-3fbaef54ff10b38d9a9c2621,,김해대학교,본교,경상남도,https://www.gimhae.ac.kr,,COLLEGE
+public-ec2874233cce1dd9933def06,,나사렛대학교,본교,충청남도,https://www.kornu.ac.kr,,UNIV
+public-42b407d378d133769381e8df,,나주대학교,본교,전라남도,https://www.naju.ac.kr,,COLLEGE
+public-444d6211cc59799706540874,,남부대학교,본교,광주광역시,https://www.nambu.ac.kr,,UNIV
+public-87c87dc157eadbae821cedba,,남서울대학교,본교,충청남도,https://www.nsu.ac.kr/,,UNIV
+public-7b3adfd48fa65deeec7f7c68,,남서울대학교(산업대),본교,충청남도,https://www.nsu.ac.kr,,UNIV
+public-969382c80236182bc2744dee,,농협대학교,본교,경기도,https://www.nonghyup.ac.kr,,COLLEGE
+public-3a921eb0a51775da120e770d,,단국대학교,본교,경기도,https://www.dankook.ac.kr,,UNIV
+public-b54a88be71e1fc81cc29dd77,,단국대학교,제2캠퍼,충청남도,https://www.dankook.ac.kr,,UNIV
+public-c92f31781ad02f54b9aede75,,대경대학교,본교,경상북도,https://www.tk.ac.kr,,COLLEGE
+public-2807dae7314201402c652860,,대구가톨릭대학교,본교,경상북도,https://www.cu.ac.kr,,UNIV
+public-c103d054cba3287cb9203576,,대구경북과학기술원,본교,대구광역시,https://www.dgist.ac.kr,,UNIV
+public-f34d5bb0d8e758796c55b49a,,대구공업대학교,본교,대구광역시,https://www.ttc.ac.kr,,COLLEGE
+public-b71f8f6fa46167ad9afe6c96,,대구과학대학교,본교,대구광역시,https://www.tsu.ac.kr,,COLLEGE
+public-193e8cd83a94bd8e33b088bd,,대구교육대학교,본교,대구광역시,https://www.dnue.ac.kr,,UNIV
+public-4d696e5ff4172e7b7e3e85da,,대구대학교,본교,경상북도,https://www.daegu.ac.kr,,UNIV
+public-d5f5e35e4ec430eceb32f013,,대구미래대학교,본교,경상북도,,,COLLEGE
+public-057610911a1745b8ca9e362b,,대구보건대학교,본교,대구광역시,https://www.dhc.ac.kr,,COLLEGE
+public-45d3e32f0d0e675fdc1a8a28,,대구사이버대학교,본교,경상북도,https://www.dcu.ac.kr,,UNIV
+public-9ab538c7de780dd94711e3fc,,대구예술대학교,본교,경상북도,https://www.dgau.ac.kr,,UNIV
+public-ff8ff542979380c15274d3d2,,대구외국어대학교,본교,경상북도,,,UNIV
+public-1581d7e56238a1d2126883fe,,대구한의대학교,본교,경상북도,https://www.dhu.ac.kr,,UNIV
+public-947fb1c9f2af51e2a4e2c0bb,,대덕대학교,본교,대전광역시,https://www.ddu.ac.kr,,COLLEGE
+public-dfce53997e40342158aab06c,,대동대학교,본교,부산광역시,https://www.daedong.ac.kr,,COLLEGE
+public-a2a2e452a1472f2bcca65ff1,,대림대학교,본교,경기도,https://www.daelim.ac.kr,,COLLEGE
+public-20be4a81c40816551c9b2ee8,,대신대학교,본교,경상북도,https://www.daeshin.ac.kr,,UNIV
+public-c01704efcaf2aa938d6fde1b,,대원대학교,본교,충청북도,https://www.daewon.ac.kr,,COLLEGE
+public-31e5892e1f49b620874abba0,,대전가톨릭대학교,본교,세종특별자치시,https://www.dcatholic.ac.kr,,UNIV
+public-57d9964b8cf0ad169f4c1aae,,대전과학기술대학교,본교,대전광역시,https://www.dst.ac.kr,,COLLEGE
+public-c23147f12450889a11193110,,대전대학교,본교,대전광역시,https://www.dju.ac.kr,,UNIV
+public-a1da4239b2fe3c7ceb97092a,,대전보건대학교,본교,대전광역시,https://www.hit.ac.kr,,COLLEGE
+public-eeddbc4d8af91b063a9ded32,,대전신학대학교,본교,대전광역시,https://www.daejeon.ac.kr,,UNIV
+public-39a8f220dd206f1e09512fbd,,대진대학교,본교,경기도,https://www.daejin.ac.kr,,UNIV
+public-72339cad4be67de4de4a572e,,덕성여자대학교,본교,서울특별시,https://www.duksung.ac.kr,,UNIV
+public-cd0420bdc101532012c40893,,동강대학교,본교,광주광역시,https://www.dkc.ac.kr,,COLLEGE
+public-3974f766683445e33ddfdd8a,,동국대학교,WISE · 분교,경상북도,https://wise.dongguk.ac.kr,,UNIV
+public-a2fe53f78a29308df076d378,,동국대학교,본교,서울특별시,https://www.dongguk.edu,,UNIV
+public-deca312efc76a142597e40eb,,동남보건대학교,본교,경기도,https://www.dongnam.ac.kr,,COLLEGE
+public-c04e66e6fb212129de429502,,동덕여자대학교,본교,서울특별시,https://www.dongduk.ac.kr,,UNIV
+public-702b555b1fa9782d80be16d0,,동명대학교,본교,부산광역시,https://www.tu.ac.kr,,UNIV
+public-d865d8a96b3798e87ca7e96d,,동부산대학교,본교,부산광역시,,,COLLEGE
+public-0900ade7173b319ecbedc7e0,,동서대학교,본교,부산광역시,https://www.dongseo.ac.kr,,UNIV
+public-4739c8658d89f59c0e120ed3,,동서울대학교,본교,경기도,https://www.du.ac.kr,,COLLEGE
+public-de0434d5902e9395e971ac5d,,동신대학교,본교,전라남도,https://www.dsu.ac.kr,,UNIV
+public-698c09863c901a5f1fd7df0f,,동아대학교,본교,부산광역시,https://www.donga.ac.kr,,UNIV
+public-4d48b2af29df033c80851513,,동아방송예술대학교,본교,경기도,https://www.dima.ac.kr,,COLLEGE
+public-b9d62b42b7b0918fdafd4e0a,,동아보건대학교,본교,전라남도,https://www.duh.ac.kr,,COLLEGE
+public-78f38c55edeaf08d65fd8c82,,동양대학교,본교,경상북도,https://www.dyu.ac.kr,,UNIV
+dongyang-mirae-main,,동양미래대학교,본교,서울특별시,https://www.dongyang.ac.kr/,https://www.dongyang.ac.kr/dongyang/71/subview.do,COLLEGE
+public-148cc50eb1226cf2edf1b6f3,,동우대학,본교,강원특별자치도,,,COLLEGE
+public-428884c93fc559f2f8c8ec9c,,동원과학기술대학교,본교,경상남도,https://www.dist.ac.kr,,COLLEGE
+public-104939a2caa3c692fab8aaa9,,동원대학교,본교,경기도,https://www.tw.ac.kr,,COLLEGE
+public-39c39875c6d3c2243dd49b92,,동의과학대학교,본교,부산광역시,https://www.dit.ac.kr,,COLLEGE
+public-4300e3ac5dcd323e8f03fcfc,,동의대학교,본교,부산광역시,https://www.deu.ac.kr,,UNIV
+public-329d1d74f7c7e71c6b369cf1,,두원공과대학교,본교,경기도,https://www.doowon.ac.kr,,COLLEGE
+public-924be2a211962f414ce19344,,디지털서울문화예술대학교,본교,서울특별시,https://www.scau.ac.kr,,UNIV
+public-b82cbe53e473c4bed2f740ee,,루터대학교,본교,경기도,https://www.ltu.ac.kr,,UNIV
+public-f0bbf6fd1518c408aedae3b4,,마산대학교,본교,경상남도,https://www.masan.ac.kr,,COLLEGE
+public-3aea4fcde93c7d5252008602,,명지대학교,본교,경기도,https://www.mju.ac.kr,,UNIV
+public-af3279b031790807d495f277,,명지대학교,제2캠퍼,서울특별시,https://www.mju.ac.kr,,UNIV
+public-c562b2d596a2b0024f2036e6,,명지전문대학,본교,서울특별시,https://www.mjc.ac.kr,,COLLEGE
+public-f7f4112d4e3caea6bd559660,,목원대학교,본교,대전광역시,https://www.mokwon.ac.kr,,UNIV
+public-c7fc3e6b5f9ca220d03ace93,,목포가톨릭대학교,본교,전라남도,https://www.mcu.ac.kr,,UNIV
+public-0e31b9a8e72cece316b401f0,,목포과학대학교,본교,전라남도,https://www.msu.ac.kr,,COLLEGE
+public-f02f1991fbbeead22eb7281b,,문경대학교,본교,경상북도,https://www.mkc.ac.kr,,COLLEGE
+public-e135b6ddfcd4d7874b05cc72,,배재대학교,본교,대전광역시,https://www.pcu.ac.kr,,UNIV
+public-5ddd2ec3bd72c3e98e6dcea9,,배화여자대학교,본교,서울특별시,https://www.baewha.ac.kr,,COLLEGE
+public-1829b2e043a2bf3e106f9fe4,,백석대학교,본교,충청남도,https://www.bu.ac.kr,,UNIV
+public-b4b511e707a7289bc44b13a1,,백석문화대학교,본교,충청남도,https://www.bscu.ac.kr,,COLLEGE
+public-2314a2ae5d75d25c09bf6797,,백제예술대학교,본교,전북특별자치도,https://www.paekche.ac.kr,,COLLEGE
+public-e32d35dc4f40e5ef76e1d9ae,,부산가톨릭대학교,본교,부산광역시,https://www.cup.ac.kr,,UNIV
+public-a403645b63028e07c2ef09c0,,부산경상대학교,본교,부산광역시,https://www.bsks.ac.kr,,COLLEGE
+public-709e28e7b527fcc8a8df9f69,,부산과학기술대학교,본교,부산광역시,https://bist.ac.kr,,COLLEGE
+public-da44a6a07b0099ac75a682dc,,부산교육대학교,본교,부산광역시,https://www.bnue.ac.kr,,UNIV
+public-ac3886b37c09b602f62356a6,,부산대학교,본교,부산광역시,https://www.pusan.ac.kr,,UNIV
+public-5c12a552d6bb7ed95c3e8747,,부산디지털대학교,본교,부산광역시,https://www.bdu.ac.kr,,UNIV
+public-ec7e68600956df817d0c1d2f,,부산보건대학교,본교,부산광역시,https://www.bhu.ac.kr/,,COLLEGE
+public-dbd03fdd65fa0bd673943297,,부산여자대학교,본교,부산광역시,https://www.bwc.ac.kr,,COLLEGE
+public-b7d9c2a602f5ea03dfd8c2ff,,부산예술대학교,본교,부산광역시,https://www.busanarts.ac.kr,,COLLEGE
+public-e6c2bceb21f2e320c3c04ca1,,부산외국어대학교,본교,부산광역시,https://www.bufs.ac.kr,,UNIV
+public-c81b51819de90240d7f49151,,부산장신대학교,본교,경상남도,https://www.bpu.ac.kr,,UNIV
+public-39246a728847f41683ecae05,,부천대학교,본교,경기도,https://www.bc.ac.kr,,COLLEGE
+public-8fdce1d8405eacab5ad714bb,,사이버한국외국어대학교,본교,서울특별시,https://www.cufs.ac.kr,,UNIV
+public-39cadbcd1971f2d47b7a27ff,,삼육대학교,본교,서울특별시,https://www.syu.ac.kr,,UNIV
+public-36d9b41b5b643a1dd27ccfb0,,삼육보건대학교,본교,서울특별시,https://www.shu.ac.kr,,COLLEGE
+public-301b5a9c81557f4d44a4acac,,상명대학교,본교,서울특별시,https://www.smu.ac.kr,,UNIV
+public-b01417ec12b8fc766207d224,,상명대학교,제2캠퍼,충청남도,https://www.smuc.ac.kr,,UNIV
+public-3274501e54dcbd1cc5379aff,,상지대학교,본교,강원특별자치도,https://www.sangji.ac.kr,,UNIV
+public-93517e766b4cc00d6aaa11ce,,상지영서대학교,본교,강원특별자치도,,,COLLEGE
+public-ccec1ef555dc29ea82e20ca3,,서강대학교,본교,서울특별시,https://www.sogang.ac.kr,,UNIV
+public-b1256c7c0e52a6e71e4b2ec2,,서경대학교,본교,서울특별시,https://www.skuniv.ac.kr,,UNIV
+public-d38eba5f361f1ac1badc233b,,서남대학교,본교,전북특별자치도,https://www.seonam.ac.kr,,UNIV
+public-351433c3d66b930be9001c01,,서남대학교,제2캠퍼,충청남도,,,UNIV
+public-c028d2a5574ce2784165ed86,,서라벌대학교,본교,경상북도,,,COLLEGE
+public-465b14a6b4c557d4b786ac14,,서영대학교,본교,광주광역시,https://www.seoyeong.ac.kr,,COLLEGE
+public-12c452114dbb1ec32ef4faed,,서울과학기술대학교,본교,서울특별시,https://www.seoultech.ac.kr,,UNIV
+public-0f3aa955a16657b791b3f024,,서울교육대학교,본교,서울특별시,https://www.snue.ac.kr,,UNIV
+public-61a16934efac0e8e99b73ee3,,서울기독대학교,본교,서울특별시,https://www.scu.ac.kr,,UNIV
+seoul-national-main,,서울대학교,관악캠퍼스,서울특별시,https://www.snu.ac.kr,,UNIV
+public-2ce238bfb260138e55d25bd9,,서울디지털대학교,본교,서울특별시,https://www.sdu.ac.kr,,UNIV
+public-95a867fb3a64a6a37bc1c7d7,,서울사이버대학교,본교,서울특별시,https://www.iscu.ac.kr,,UNIV
+public-1533ffde8b170157d99e03ae,,서울시립대학교,본교,서울특별시,https://www.uos.ac.kr,,UNIV
+public-591b75414321e11f66019b95,,서울신학대학교,본교,경기도,https://www.stu.ac.kr,,UNIV
+public-8471d699dc284bf27ba3f2de,,서울여자간호대학교,본교,서울특별시,https://www.snjc.ac.kr,,COLLEGE
+public-3a293b47501a5abdbbea1193,,서울여자대학교,본교,서울특별시,https://www.swu.ac.kr,,UNIV
+public-41770e3aff1db7266b26b0ee,,서울예술대학교,본교,경기도,https://www.seoularts.ac.kr,,COLLEGE
+public-159c71627ec42051497f4b5d,,서울장신대학교,본교,경기도,https://www.sjs.ac.kr,,UNIV
+public-048a37cca351d883f2bc2f18,,서울한영대학교,본교,서울특별시,https://shyu.ac.kr,,UNIV
+public-e6daebd4107b92bb4e3e1c3f,,서원대학교,본교,충청북도,https://www.seowon.ac.kr,,UNIV
+public-019408ed838f0061609224c2,,서일대학교,본교,서울특별시,https://www.seoil.ac.kr,,COLLEGE
+public-36e5de5b1dd3cbb3d8b1f176,,서정대학교,본교,경기도,https://www.seojeong.ac.kr,,COLLEGE
+public-3fb20dc9765e77825e295221,,서해대학,본교,전북특별자치도,,,COLLEGE
+public-5bf26f5f566ac35f5d8f6890,,선린대학교,본교,경상북도,https://www.sunlin.ac.kr,,COLLEGE
+public-bf818de82e76f35f382c1e77,,선문대학교,본교,충청남도,https://www.sunmoon.ac.kr,,UNIV
+public-15aa77fe985058a105966a05,,성결대학교,본교,경기도,https://www.sungkyul.ac.kr,,UNIV
+public-e0bc83d97441d966f8b274f5,,성공회대학교,본교,서울특별시,https://www.skhu.ac.kr,,UNIV
+public-d8ecd30ce9ab51856bf4481f,,성균관대학교,본교,서울특별시,https://www.skku.edu,,UNIV
+public-206b7d31efb22681164c1c40,,성신여자대학교,본교,서울특별시,https://www.sungshin.ac.kr,,UNIV
+public-2f7144d08d7a942a617aad54,,성심외국어대학,본교,부산광역시,https://www.sungsim.ac.kr,,COLLEGE
+public-086a3ccc008e111d7f815c83,,성운대학교,본교,경상북도,https://www.sw.ac.kr,,COLLEGE
+public-7013f48a1f1b0037c91c4cef,,세경대학교,본교,강원특별자치도,https://www.saekyung.ac.kr,,COLLEGE
+public-2f9b598c0eb4ef1ef138c953,,세명대학교,본교,충청북도,https://www.semyung.ac.kr,,UNIV
+public-7a86cfe2d5e2b08ce905daa4,,세종대학교,본교,서울특별시,https://www.sejong.ac.kr,,UNIV
+public-5c5d61480a9ad00b9c1b8966,,세종사이버대학교,본교,서울특별시,https://home.sjcu.ac.kr/ko/index.do,,UNIV
+public-77adadd3e74c4243438013fe,,세한대학교,본교,전라남도,https://www.sehan.ac.kr,,UNIV
+public-3a3eba3c868fbc74565fd83b,,송곡대학교,본교,강원특별자치도,https://www.songgok.ac.kr,,COLLEGE
+public-42c6e46028113b141cfce6d1,,송원대학교,본교,광주광역시,https://www.songwon.ac.kr,,UNIV
+public-a1d24fb62790196389812e8e,,송호대학교,본교,강원특별자치도,https://www.songho.ac.kr,,COLLEGE
+public-a97a9eefd524b0daf67498f1,,수성대학교,본교,대구광역시,https://www.sc.ac.kr,,COLLEGE
+public-3837085fb90a376d559dbed9,,수원가톨릭대학교,본교,경기도,https://www.suwoncatholic.ac.kr,,UNIV
+public-e086646c1add92addca66e8d,,수원과학대학교,본교,경기도,https://www.ssc.ac.kr,,COLLEGE
+public-2eabf471997c4cc1f8877d7c,,수원대학교,본교,경기도,https://www.suwon.ac.kr,,UNIV
+public-b887ba5907ade772bb65e67b,,수원여자대학교,본교,경기도,https://www.swc.ac.kr,,COLLEGE
+public-f40202abefa65e830e1eaddf,,숙명여자대학교,본교,서울특별시,https://www.sookmyung.ac.kr,,UNIV
+public-f9218e22e061c25518f210f5,,순복음총회신학교,본교,충청북도,https://www.kcc.ac.kr,,UNIV
+public-5e0fdc17c9bfe2a4a3cce0ee,,순천제일대학교,본교,전라남도,https://www.suncheon.ac.kr,,COLLEGE
+public-728de976922625433f2644b5,,순천향대학교,본교,충청남도,https://www.sch.ac.kr,,UNIV
+public-b3cdc85c31faeeab297b43e7,,숭실대학교,본교,서울특별시,https://www.ssu.ac.kr,,UNIV
+public-a4e14c82c68ea7cf7ca6e37b,,숭실사이버대학교,본교,서울특별시,https://www.kcu.ac,,UNIV
+public-9989b2a4d371531d7d431b1e,,숭의여자대학교,본교,서울특별시,https://www.sewu.ac.kr,,COLLEGE
+public-21c3f885cc851f8d3fb1620a,,신경주대학교,본교,경상북도,https://sgu.ac.kr/ko/main.php,,UNIV
+public-d5c88141590603958baeb4d7,,신구대학교,본교,경기도,https://www.shingu.ac.kr,,COLLEGE
+public-c90ca5039687922fdf720bcf,,신라대학교,본교,부산광역시,https://www.silla.ac.kr,,UNIV
+public-db9c02dd54ebd1b18cd4e9a2,,신성대학교,본교,충청남도,https://www.shinsung.ac.kr,,COLLEGE
+public-0762c56d2e149f653423619e,,신안산대학교,본교,경기도,https://www.sau.ac.kr,,COLLEGE
+public-306879405c3efecd6401280b,,신한대학교,본교,경기도,https://www.shinhan.ac.kr/,,UNIV
+public-9bec57d3ccc8c4e1302b7280,,신한대학교,제2캠퍼,경기도,https://www.shinhan.ac.kr/,,UNIV
+public-57d4234026865756c7e6cca9,,신흥대학교,본교,경기도,,,COLLEGE
+public-502b75893dc3c43c51c61652,,아신대학교,본교,경기도,https://www.acts.ac.kr,,UNIV
+public-34cba8077056627e71d4116b,,아주대학교,본교,경기도,https://www.ajou.ac.kr,,UNIV
+public-601b04af93cad1f4dc62e395,,아주자동차대학교,본교,충청남도,https://www.motor.ac.kr,,COLLEGE
+public-e27b936129e6bfd79779d98a,,안동과학대학교,본교,경상북도,https://www.asc.ac.kr,,COLLEGE
+public-f8784d3404283b98b7e6b9da,,안산대학교,본교,경기도,https://www.ansan.ac.kr,,COLLEGE
+public-177cb5878108fc83d17a4840,,안양대학교,본교,경기도,https://www.anyang.ac.kr/main/index.do,,UNIV
+public-9a83bc2087bc829881c8e965,,안양대학교,제2캠퍼,인천광역시,https://www.anyang.ac.kr/main/index.do,,UNIV
+public-17d50f8f3d85a3a3b6b42680,,여주대학교,본교,경기도,https://www.yit.ac.kr,,COLLEGE
+public-e818cab669f5fceb013075ef,,연성대학교,본교,경기도,https://www.yeonsung.ac.kr,,COLLEGE
+public-edc323d544c638920726bdb2,,연세대학교,미래 · 분교,강원특별자치도,https://mirae.yonsei.ac.kr/wj/index.do,,UNIV
+yonsei-sinchon,,연세대학교,신촌캠퍼스,서울특별시,https://www.yonsei.ac.kr,,UNIV
+public-2f60aa5b9a738dcee3be9b5e,,연암공과대학교,본교,경상남도,https://www.yc.ac.kr,,COLLEGE
+public-a202f2df36ee3d37e400ac13,,연암대학교,본교,충청남도,https://www.yonam.ac.kr,,COLLEGE
+public-4e42c54bfc33703c7d9a9660,,영남대학교,본교,경상북도,https://www.yu.ac.kr,,UNIV
+public-6051c61942b1171ac2d573ef,,영남신학대학교,본교,경상북도,https://www.ytus.ac.kr,,UNIV
+public-b8ddeecedf166c58e6e61cb7,,영남외국어대학,본교,경상북도,https://www.yflc.ac.kr,,COLLEGE
+public-c7485f0dee17b397cd778c24,,영남이공대학교,본교,대구광역시,https://www.ync.ac.kr,,COLLEGE
+public-f024fcd37795a622fc987dc0,,영산대학교,양산 · 본교,경상남도,https://www.ysu.ac.kr,,UNIV
+public-b9e1c484b1c8a06a24882963,,영산대학교,해운대 · 제2캠퍼,부산광역시,https://www.ysu.ac.kr,,UNIV
+public-f92bdbcd1339e528e117b642,,영산선학대학교,본교,전라남도,https://www.youngsan.ac.kr,,UNIV
+public-d181847269a2a91f21f37d1b,,영진사이버대학교,본교,대구광역시,https://www.ycu.ac.kr,,COLLEGE
+public-fee25adf06a0dc46d23806eb,,영진전문대학교,본교,대구광역시,https://www.yju.ac.kr,,COLLEGE
+public-753bf79fa59c29b0dbe392bb,,예수대학교,본교,전북특별자치도,https://www.jesus.ac.kr,,UNIV
+public-edc6b7e948bb114dcc2718a1,,예원예술대학교,본교,전북특별자치도,https://www.yewon.ac.kr,,UNIV
+public-e5471ca06c55e981ff212c53,,예원예술대학교,제2캠퍼,경기도,https://www.yewon.ac.kr,,UNIV
+public-3ee0b3b186e485c6e71016d3,,오산대학교,본교,경기도,https://www.osan.ac.kr,,COLLEGE
+public-ddd31e3c4371f6487be29eea,,용인대학교,본교,경기도,https://www.yongin.ac.kr,,UNIV
+public-b429d9937aeb02a4fa8aa0d6,,용인예술과학대학교,본교,경기도,https://www.ysc.ac.kr,,COLLEGE
+public-6a6b8249c872161ef299315a,,우석대학교,본교,전북특별자치도,https://www.woosuk.ac.kr,,UNIV
+public-d1326ebd4903acbb6d6d8e39,,우송대학교,본교,대전광역시,https://www.wsu.ac.kr,,UNIV
+public-1d11fd91829bbb4dcf796112,,우송대학교(산업대),본교,대전광역시,https://www.wsu.ac.kr,,UNIV
+public-ee4fceb4658b618e947254a0,,우송정보대학,본교,대전광역시,https://www.wsi.ac.kr,,COLLEGE
+public-26272d7748c6f9446f4dd535,,울산과학기술원,본교,울산광역시,https://www.unist.ac.kr,,UNIV
+public-64bd9964399eea40dd3893e8,,울산과학대학교,본교,울산광역시,https://www.uc.ac.kr,,COLLEGE
+public-c178e12d393280a834228091,,울산대학교,본교,울산광역시,https://www.ulsan.ac.kr,,UNIV
+public-68ee57e735153f7381517c5e,,웅지세무대학교,본교,경기도,https://www.wat.ac.kr,,COLLEGE
+public-95a21e79a651d219c10460d4,,원광대학교,본교,전북특별자치도,https://www.wku.ac.kr,,UNIV
+public-a58324a0acecd4c46e7d97a3,,원광디지털대학교,본교,전북특별자치도,https://www.wdu.ac.kr,,UNIV
+public-403f2268aba437af67def9f7,,원광보건대학교,본교,전북특별자치도,https://www.wu.ac.kr,,COLLEGE
+public-b81b8f11fcbca21fb3a125f4,,위덕대학교,본교,경상북도,https://www.uu.ac.kr,,UNIV
+public-8bbcf7412371c4fccc00759b,,유원대학교,본교,충청북도,https://www.U1.ac.kr,,UNIV
+public-dfe3efa621a0f1a8d958d2a0,,유한대학교,본교,경기도,https://www.yuhan.ac.kr,,COLLEGE
+public-630b8c0b8b9fc617fd2b0181,,을지대학교,본교,대전광역시,https://www.eulji.ac.kr,,UNIV
+public-22444036e6d75eb2cd5a85b9,,을지대학교,제2캠퍼,경기도,https://www.eulji.ac.kr,,UNIV
+public-a99549015b4eb13b092f7f99,,을지대학교,제3캠퍼,경기도,https://www.eulji.ac.kr,,UNIV
+public-4eb9f1d9cbcdc9176744d11a,,이화여자대학교,본교,서울특별시,https://www.ewha.ac.kr,,UNIV
+public-11ec2abb3f379d1dd8b5ebde,,인덕대학교,본교,서울특별시,https://www.induk.ac.kr,,COLLEGE
+public-c2b7e261cfed390923f71d19,,인제대학교,본교,경상남도,https://www.inje.ac.kr,,UNIV
+public-d69e222eb4df609eb074b249,,인제대학교,제2캠퍼,부산광역시,https://www.inje.ac.kr,,UNIV
+public-0eba7fa31ca102daf740352c,,인천가톨릭대학교,본교,인천광역시,https://www.iccu.ac.kr,,UNIV
+public-139a5bd7ab7cefa64a24bf91,,인천가톨릭대학교,제2캠퍼,인천광역시,https://www.iccu.ac.kr,,UNIV
+public-be7e2247bc0c4646eadc9e62,,인천대학교,본교,인천광역시,https://www.inu.ac.kr/,,UNIV
+public-7727b5162d1c05ea4299913d,,인하공업전문대학,본교,인천광역시,https://www.inhatc.ac.kr,,COLLEGE
+public-0f411d766965e8b5adbe83b8,,인하대학교,본교,인천광역시,https://www.inha.ac.kr,,UNIV
+public-e80d59d0da8276a9068147f3,,장로회신학대학교,본교,서울특별시,https://www.puts.ac.kr,,UNIV
+public-557fadd1882fe54e48f96275,,장안대학교,본교,경기도,https://www.jangan.ac.kr,,COLLEGE
+public-d3d174d4ac8125348866925e,,재능대학교,본교,인천광역시,https://www.jeiu.ac.kr,,COLLEGE
+public-3ce64b22ee1913214dffa344,,적십자간호대학,본교,서울특별시,,,COLLEGE
+public-65e50dd22c4f46fc8d39f5cf,,전남과학대학교,본교,전라남도,https://www.cntu.ac.kr,,COLLEGE
+public-ce31060bee1119cd196b53db,,전남대학교,본교,광주광역시,https://www.chonnam.ac.kr,,UNIV
+public-b6e52d3aa3f101d14e0aa50e,,전남대학교,제2캠퍼,전라남도,https://www.chonnam.ac.kr,,UNIV
+public-afe98cc8986c492bc7c6ac5e,,전남도립대학교,본교,전라남도,https://www.dorip.ac.kr,,COLLEGE
+public-8abc32c2703609fe05caf682,,전북과학대학교,본교,전북특별자치도,https://www.jbsc.ac.kr,,COLLEGE
+public-38a76fc2646ad2504b4cfab1,,전북대학교,본교,전북특별자치도,https://www.jbnu.ac.kr,,UNIV
+public-00a4e16195a4650239fab5ff,,전주교육대학교,본교,전북특별자치도,https://www.jnue.kr,,UNIV
+public-e0febe724bba52d61a8b9c2f,,전주기전대학,본교,전북특별자치도,https://www.kijeon.ac.kr,,COLLEGE
+public-d3fa9650e70177603ab1d846,,전주대학교,본교,전북특별자치도,https://www.jj.ac.kr,,UNIV
+public-96f13484a6443bc67371f1ed,,전주비전대학교,본교,전북특별자치도,https://www.jvision.ac.kr,,COLLEGE
+public-cb58e017be369ff68c63f51a,,정석대학,본교,서울특별시,,,UNIV
+public-52ce8654a55ec991af21e9ef,,제주관광대학교,본교,제주특별자치도,https://www.jtu.ac.kr,,COLLEGE
+public-719efda2ffce89f929a5ba94,,제주국제대학교,본교,제주특별자치도,https://www.jeju.ac.kr,,UNIV
+public-9cf08e44379994c69389b206,,제주대학교,본교,제주특별자치도,https://www.jejunu.ac.kr,,UNIV
+public-fb07f767ad09ba522b66109e,,제주산업정보대학,본교,제주특별자치도,https://www.jeju.ac.kr,,COLLEGE
+public-5b46209e0a70b84bb0b019bc,,제주한라대학교,본교,제주특별자치도,https://www.chu.ac.kr,,COLLEGE
+public-2a33bcc16ca08d4dfbffeeff,,조선간호대학교,본교,광주광역시,https://www.cnc.ac.kr,,COLLEGE
+public-43ddc8c8ccf300f2ab7c9e7c,,조선대학교,본교,광주광역시,https://www.chosun.ac.kr,,UNIV
+public-9ddf1ff5f9d715db47bc802b,,조선이공대학교,본교,광주광역시,https://www.cst.ac.kr,,COLLEGE
+public-5feabd4bebe5227ecca8025c,,중부대학교,본교,충청남도,https://www.joongbu.ac.kr,,UNIV
+public-979c20e5eb25d784903a7b7a,,중앙대학교,본교,서울특별시,https://www.cau.ac.kr,,UNIV
+public-918c0cc34cd7a13cc8416ba3,,중앙대학교,제2캠퍼,경기도,https://www.cau.ac.kr,,UNIV
+public-a672c113182a569b1b9deaa6,,중앙승가대학교,본교,경기도,https://admission.sangha.ac.kr,,UNIV
+public-870914778a35a1537f3adfd7,,중원대학교,본교,충청북도,https://www.jwu.ac.kr,,UNIV
+public-55cdb1071582d8b8b7205269,,진주교육대학교,본교,경상남도,https://www.cue.ac.kr,,UNIV
+public-e3c387a4aee8e2e179b02f0e,,진주보건대학교,본교,경상남도,https://www.jhc.ac.kr,,COLLEGE
+public-c322aaa1f249f9c08a7dc44d,,진주산업대학교(산업대),본교,경상남도,,,UNIV
+public-67e2afc62612fe831401f086,,차의과학대학교,본교,경기도,https://www.cha.ac.kr,,UNIV
+public-9d060fc44c00c923b421122a,,창신대학,본교,경상남도,,,COLLEGE
+public-bdc167aa1084d84d4b04667e,,창신대학교,본교,경상남도,https://www.cs.ac.kr,,UNIV
+public-afd9aef0555a26b21695a727,,창원문성대학교,본교,경상남도,https://www.cmu.ac.kr,,COLLEGE
+public-d0a859a4015d26396b6867f9,,청강문화산업대학교,본교,경기도,https://www.ck.ac.kr,,COLLEGE
+public-cdfed33e8c89ecbfeb7aa2ee,,청암대학교,본교,전라남도,https://ca.ac.kr,,COLLEGE
+public-d33571f05dc6daf2a16f2e0f,,청운대학교,본교,충청남도,https://www.chungwoon.ac.kr,,UNIV
+public-4985e4a343a22593b4a10f17,,청주교육대학교,본교,충청북도,https://www.cje.ac.kr,,UNIV
+public-5618d59501dd2e53cac59e13,,청주대학교,본교,충청북도,https://www.cju.ac.kr,,UNIV
+public-f3830d001964aa6b753efa17,,초당대학교,본교,전라남도,https://www.cdu.ac.kr,,UNIV
+public-30bfae3aa1f3eb84f7d4f06d,,총신대학교,본교,서울특별시,https://www.chongshin.ac.kr,,UNIV
+public-2222952c1cc3eee9e4b8a918,,추계예술대학교,본교,서울특별시,https://www.chugye.ac.kr,,UNIV
+public-b22a5e48e620a7cae81725e1,,춘천교육대학교,본교,강원특별자치도,https://www.cnue.ac.kr,,UNIV
+public-78d0e066d0e691ad24a7e4ee,,춘해보건대학교,본교,울산광역시,https://www.ch.ac.kr,,COLLEGE
+public-886f3cd4a154f19c9ebd7ef0,,충남대학교,본교,대전광역시,https://www.cnu.ac.kr,,UNIV
+public-61b48636304cbf37903dd70f,,충남도립대학교,본교,충청남도,https://www.cnsu.ac.kr/univ/main.do,,COLLEGE
+public-ba104b91d3550bf2e3ad5e4f,,충북대학교,본교,충청북도,https://www.chungbuk.ac.kr,,UNIV
+public-bcbf6e208461fb19636563c8,,충북도립대학교,본교,충청북도,https://www.cpu.ac.kr,,COLLEGE
+public-9bc2bbfa88be544525b30e94,,충북보건과학대학교,본교,충청북도,https://www.chsu.ac.kr,,COLLEGE
+public-798788f605bab19deed774b0,,충청대학교,본교,충청북도,https://www.ok.ac.kr,,COLLEGE
+public-5047c4cf7c4bbbbd46976477,,칼빈대학교,본교,경기도,https://www.calvin.ac.kr,,UNIV
+public-f5eedde0c4d595c063cc3a2d,,탐라대학교,본교,제주특별자치도,,,UNIV
+public-5321d34ffa33b73c630db7eb,,태재대학교,본교,서울특별시,https://www.taejae.ac.kr,,UNIV
+public-1330b1fc55bf7216377b3100,,평택대학교,본교,경기도,https://www.ptu.ac.kr,,UNIV
+public-2c937ee779ba44322261e91c,,포항공과대학교,본교,경상북도,https://www.postech.ac.kr,,UNIV
+public-14b04bd88eefa43363f63580,,포항대학교,본교,경상북도,https://www.pohang.ac.kr,,COLLEGE
+public-f0fc3eddcdb13a9b7a23e433,,한경국립대학교,본교,경기도,https://www.hknu.ac.kr,,UNIV
+public-d247ebd5300753dccbb8d10f,,한국골프과학기술대학교,본교,강원특별자치도,https://www.kg.ac.kr,,COLLEGE
+public-206fad68d2fef178918948d4,,한국공학대학교,본교,경기도,https://www.tukorea.ac.kr,,UNIV
+public-3fca1603b67015eb1517b3c6,,한국과학기술원,본교,대전광역시,https://www.kaist.ac.kr,,UNIV
+public-795ed58f656c0882d13269f4,,한국관광대학교,본교,경기도,https://www.ktc.ac.kr,,COLLEGE
+public-e6ea23e32d04b1a4db129380,,한국교원대학교,본교,충청북도,https://www.knue.ac.kr,,UNIV
+public-8690e2e8e445155aaa357905,,한국기술교육대학교,본교,충청남도,https://www.koreatech.ac.kr,,UNIV
+public-3096ca6244495e9cbc5c1f4e,,한국농수산대학교,본교,전북특별자치도,https://www.af.ac.kr,,COLLEGE
+public-2634745c0c757dff94ab42ec,,한국방송통신대학교,본교,서울특별시,https://www.knou.ac.kr,,UNIV
+public-cf487104e5e469a36db678c5,,한국복지대학교,본교,경기도,,,COLLEGE
+public-a0207b9f5ccb08e177ed6cbf,,한국복지사이버대학교,본교,경상북도,https://www.corea.ac.kr,,COLLEGE
+public-723b1f9c41a9fb80f48a4aa9,,한국성서대학교,본교,서울특별시,https://www.bible.ac.kr,,UNIV
+public-0a5cd33228bb1f918bb9318c,,한국승강기대학교,본교,경상남도,https://www.klc.ac.kr,,COLLEGE
+public-f48cd5dec5a99b9c7dd26d72,,한국에너지공과대학교,본교,전라남도,https://www.kentech.ac.kr/,,UNIV
+public-cbdaeae9acaa5b74a83a47e1,,한국열린사이버대학교,본교,서울특별시,https://www.ocu.ac.kr,,UNIV
+public-cd831d4a4352b82882b09992,,한국영상대학교,본교,세종특별자치시,https://www.pro.ac.kr,,COLLEGE
+public-7e04f307548ce3d9844e1a0f,,한국예술종합학교,본교,서울특별시,https://Karts.ac.kr/,,UNIV
+public-b511b3d1469f9e6022754ad7,,한국외국어대학교,본교,서울특별시,https://www.hufs.ac.kr,,UNIV
+public-4acba8231347620a30010df6,,한국전통문화대학교,본교,충청남도,https://www.knuh.ac.kr,,UNIV
+public-066855a402b61d031f22315e,,한국체육대학교,본교,서울특별시,https://www.knsu.ac.kr/,,UNIV
+public-1f7cb62a5f3c06264a23226c,,한국침례신학대학교,본교,대전광역시,https://www.kbtus.ac.kr,,UNIV
+public-cce7fc3c9b5478d62fc443ce,,한국폴리텍 I 대학 서울강서캠퍼스,본교,서울특별시,https://kangseo.kopo.ac.kr,,COLLEGE
+public-bc365d13fcf436a62e62416c,,한국폴리텍 I 대학 서울정수캠퍼스,본교,서울특별시,https://www.kopo.ac.kr/jungsu/index.do,,COLLEGE
+public-2a5fbbdae58d2eb779f17dad,,한국폴리텍 I 대학 성남캠퍼스,본교,경기도,https://seongnam.kopo.ac.kr/,,COLLEGE
+public-484cf21cbf68eb53a0b12478,,한국폴리텍 I 대학 제주캠퍼스,본교,제주특별자치도,https://jeju.kopo.ac.kr,,COLLEGE
+public-b972d41ae654203684f90611,,한국폴리텍 II 대학 남인천캠퍼스,본교,인천광역시,https://www.kopo.ac.kr/namincheon/index.do,,COLLEGE
+public-a90190c8e20025e5cf3934ce,,한국폴리텍 II 대학 인천캠퍼스,본교,인천광역시,https://www.kopo.ac.kr/incheon,,COLLEGE
+public-e5d04439b8c8508190493171,,한국폴리텍 II 대학 화성캠퍼스,본교,경기도,https://www.kopo.ac.kr/hwaseong,,COLLEGE
+public-db181afeb5327070c05e0885,,한국폴리텍 III 대학 강릉캠퍼스,본교,강원특별자치도,https://kopo.ac.kr/gangneung,,COLLEGE
+public-605be0fa3b72ca230e167e85,,한국폴리텍 III 대학 원주캠퍼스,본교,강원특별자치도,https://kopo.ac.kr/wonju,,COLLEGE
+public-fe8b853e549405a6e8a5e062,,한국폴리텍 III 대학 춘천캠퍼스,본교,강원특별자치도,https://www.kopo.ac.kr/chuncheon/index.do,,COLLEGE
+public-d13dd8b9c0d4a128cbf5d475,,한국폴리텍 IV 대학 대전캠퍼스,본교,대전광역시,https://www.kopo.ac.kr/daejeon,,COLLEGE
+public-fff5f894418f6f5b1f3f9678,,한국폴리텍 IV 대학 아산캠퍼스,본교,충청남도,https://kopo.ac.kr/asan,,COLLEGE
+public-57c13ed3dc03aa3166b45cc1,,한국폴리텍 IV 대학 청주캠퍼스,본교,충청북도,https://kopo.ac.kr/cheongju,,COLLEGE
+public-baabfd260aebe2e49f21104e,,한국폴리텍 IV 대학 충남캠퍼스,본교,충청남도,https://www.kopo.ac.kr/chungnam,,COLLEGE
+public-44c8b6078c6f975f8b1852e0,,한국폴리텍 V 대학 광주캠퍼스,본교,광주광역시,https://www.kopo.ac.kr/gwangju,,COLLEGE
+public-a6ac26e7b2963eeddc8b3cfe,,한국폴리텍 V 대학 순천캠퍼스,본교,전라남도,https://kopo.ac.kr/suncheon,,COLLEGE
+public-0b5df5387c41fdbc49dea84c,,한국폴리텍 V 대학 익산캠퍼스,본교,전북특별자치도,https://www.kopo.ac.kr/iksan,,COLLEGE
+public-4fa91499cf1c02add3dc113a,,한국폴리텍 V 대학 전남캠퍼스,본교,전라남도,https://www.kopo.ac.kr/jeonnam,,COLLEGE
+public-ba9a2e6d0f71c3cf72be1978,,한국폴리텍 V 대학 전북캠퍼스,본교,전북특별자치도,https://www.kopo.ac.kr/jb/index.do,,COLLEGE
+public-d272c091cbcc3a8b19cf22ac,,한국폴리텍 VI 대학 구미캠퍼스,본교,경상북도,https://kopo.ac.kr/gumi,,COLLEGE
+public-213e9711fefcf5454779a2a1,,한국폴리텍 VI 대학 대구캠퍼스,본교,대구광역시,https://daegu.kopo.ac.kr,,COLLEGE
+public-6be862c51f71ebc42bc90b4f,,한국폴리텍 VI 대학 영남융합기술캠퍼,본교,대구광역시,https://kopo.ac.kr/yct,,COLLEGE
+public-46dc1b0da0a329b5e39c630f,,한국폴리텍 VI 대학 영주캠퍼스,본교,경상북도,https://www.kopo.ac.kr/yeongju,,COLLEGE
+public-c315999917f52d7667a3dc4c,,한국폴리텍 VII 대학 동부산캠퍼스,본교,부산광역시,https://www.kopo.ac.kr/dongbusan,,COLLEGE
+public-0a6604cf2f9e6a843370b583,,한국폴리텍 VII 대학 부산캠퍼스,본교,부산광역시,https://www.kopo.ac.kr/busan,,COLLEGE
+public-285dc2edf92f7c56d5964d98,,한국폴리텍 VII 대학 울산캠퍼스,본교,울산광역시,https://kopo.ac.kr/ulsan,,COLLEGE
+public-774a3f382e49f708dc5d0d88,,한국폴리텍 VII 대학 진주캠퍼스,본교,경상남도,https://jinju.kopo.ac.kr,,COLLEGE
+public-52527d3dde994207ca09cc61,,한국폴리텍 VII 대학 창원캠퍼스,본교,경상남도,https://changwon.kopo.ac.kr,,COLLEGE
+public-8eb6178b400772fd2a4cd1d2,,한국폴리텍 특성화대학 로봇캠퍼스,본교,경상북도,https://www.kopo.ac.kr/robot/index.do,,COLLEGE
+public-dc4ddf6e25e6ed8487c83081,,한국폴리텍 특성화대학 바이오캠퍼스,본교,충청남도,https://kopo.ac.kr/bio,,COLLEGE
+public-cd98d671e7c45af871b5c8ac,,한국폴리텍 특성화대학 반도체융합캠퍼스,본교,경기도,https://www.kopo.ac.kr/semi,,COLLEGE
+public-d95e0b1ab6a77221b889cea9,,한국폴리텍 특성화대학 항공캠퍼스,본교,경상남도,https://www.kopo.ac.kr/kapc,,COLLEGE
+public-c751c3c0a6907103f64bca20,,한국항공대학교,본교,경기도,https://www.kau.ac.kr,,UNIV
+public-74d471345999bcea4b49b395,,한남대학교,본교,대전광역시,https://www.hannam.ac.kr,,UNIV
+public-b0ab9712681d3ac01e41782d,,한동대학교,본교,경상북도,https://www.handong.edu,,UNIV
+public-b9f2ad6f650c6c200aca597f,,한라대학교,본교,강원특별자치도,https://www.halla.ac.kr,,UNIV
+public-5e538fb8558137c082e2d303,,한려대학교,본교,전라남도,,,UNIV
+public-c5bcfd4e32ca4c10a9011571,,한림대학교,본교,강원특별자치도,https://www.hallym.ac.kr,,UNIV
+public-0ad2eedd869d13c230e7e918,,한림성심대학교,본교,강원특별자치도,https://www.hsc.ac.kr,,COLLEGE
+public-a63bafcd4b436df430587290,,한밭대학교(산업대),본교,대전광역시,https://www.hanbat.ac.kr,,UNIV
+public-ba0fbee6efbe9d631b16935d,,한서대학교,본교,충청남도,https://www.hanseo.ac.kr,,UNIV
+public-26e2adb27f8188628c945f42,,한성대학교,본교,서울특별시,https://www.hansung.ac.kr,,UNIV
+public-2b253056fc4a1b893dcc529c,,한세대학교,본교,경기도,https://www.hansei.ac.kr,,UNIV
+public-ee7dea141c36091fd6f1364e,,한신대학교,본교,경기도,https://www.hs.ac.kr,,UNIV
+public-5062752a4532386d453682a0,,한양대학교,ERICA · 분교,경기도,https://www.hanyang.ac.kr,,UNIV
+public-adfc607cd3e323e94dd23a66,,한양대학교,본교,서울특별시,https://www.hanyang.ac.kr,,UNIV
+public-42f1b45b69b635577735d858,,한양사이버대학교,본교,서울특별시,https://www.hycu.ac.kr,,UNIV
+public-32183291c7776b7068dc22a3,,한양여자대학교,본교,서울특별시,https://www.hywoman.ac.kr,,COLLEGE
+public-63a55db4782123208f12a5d3,,한영대학교,본교,전라남도,https://www.hanyeong.ac.kr,,COLLEGE
+public-7c6c11ee17332648e7aaca6e,,한일장신대학교,본교,전북특별자치도,https://www.hanil.ac.kr,,UNIV
+public-ef75e4bf0d665d0e99dbf1c4,,한중대학교,본교,강원특별자치도,,,UNIV
+public-c42838c0941f89f24f340b34,,협성대학교,본교,경기도,https://www.uhs.ac.kr,,UNIV
+public-c953ba23ae73aad08be353b1,,혜전대학교,본교,충청남도,https://www.hj.ac.kr,,COLLEGE
+public-f77fa95f4a7028d309e5b9bd,,호남대학교,본교,광주광역시,https://www.honam.ac.kr,,UNIV
+public-6717dd92e5cd076e9efde380,,호남신학대학교,본교,광주광역시,https://www.htus.ac.kr,,UNIV
+public-6304591c7f2458d987493580,,호산대학교,본교,경상북도,https://www.hosan.ac.kr,,COLLEGE
+public-dabac03e40ba43c11e91f8d7,,호서대학교,본교,충청남도,https://www.hoseo.ac.kr,,UNIV
+public-6acaeebd114c6c1606623699,,호원대학교,본교,전북특별자치도,https://www.howon.ac.kr,,UNIV
+public-844190c2ab90b6d4b281cfdb,,홍익대학교,본교,서울특별시,https://www.hongik.ac.kr/,,UNIV
+public-d7e0e4f9ddb489ba2df94a05,,홍익대학교,제2캠퍼,세종특별자치시,https://www.hongik.ac.kr,,UNIV
+public-59b3201b206b33b82b2dc90f,,화성의과학대학교,본교,경기도,https://www.hsmu.ac.kr/,,UNIV
+public-a89237c72024c6328f8d9af5,,화신사이버대학교,본교,부산광역시,https://www.hscu.ac.kr,,UNIV

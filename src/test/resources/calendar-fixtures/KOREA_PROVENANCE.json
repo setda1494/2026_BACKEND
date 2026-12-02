@@ -1,0 +1,50 @@
+{
+  "note": "Actual bounded public official academic-affairs responses, no login/captcha/key. Main homepage start-only table is superseded for Korea provider by these full-range semester tables.",
+  "responses": [
+    {
+      "file": "korea-registrar-robots.txt",
+      "method": "GET",
+      "url": "https://registrar.korea.ac.kr/robots.txt",
+      "httpStatus": 200,
+      "bytes": 30,
+      "savedAtUtc": "2026-11-09T22:04:21.486796+00:00",
+      "sha256": "ab5255354694477c6bdf3e95351e9bea560ca2017068eb96c2b03e8a0e15bab3"
+    },
+    {
+      "file": "korea-registrar-2025-1.html",
+      "method": "GET",
+      "url": "https://registrar.korea.ac.kr/eduinfo/affairs/schedule.do?cYear=2025&hakGi=1&srCategoryId1=1613",
+      "httpStatus": 200,
+      "bytes": 86068,
+      "savedAtUtc": "2026-11-09T22:06:03.596045+00:00",
+      "sha256": "e2b93fbf660f2e248732e01169d4f7fb92833e8b9f0ab72e699b8e369c757c74"
+    },
+    {
+      "file": "korea-registrar-2025-2.html",
+      "method": "GET",
+      "url": "https://registrar.korea.ac.kr/eduinfo/affairs/schedule.do?cYear=2025&hakGi=2&srCategoryId1=1613",
+      "httpStatus": 200,
+      "bytes": 86814,
+      "savedAtUtc": "2026-11-09T22:06:03.680382+00:00",
+      "sha256": "357be28356e2cda1381269f0f2ed26e5f30c95ace1cee04798db06f83b10c8d4"
+    },
+    {
+      "file": "korea-registrar-2026-1.html",
+      "method": "GET",
+      "url": "https://registrar.korea.ac.kr/eduinfo/affairs/schedule.do?cYear=2026&hakGi=1&srCategoryId1=1668",
+      "httpStatus": 200,
+      "bytes": 87027,
+      "savedAtUtc": "2026-11-09T22:04:21.564148+00:00",
+      "sha256": "f4075ae700597bfe3cfb66c50c13386ac1c7168864904d68efa5aac503760753"
+    },
+    {
+      "file": "korea-registrar-2026-2.html",
+      "method": "GET",
+      "url": "https://registrar.korea.ac.kr/eduinfo/affairs/schedule.do?cYear=2026&hakGi=2&srCategoryId1=1668",
+      "httpStatus": 200,
+      "bytes": 87306,
+      "savedAtUtc": "2026-11-09T22:04:21.637088+00:00",
+      "sha256": "71451238561e122afa30dc8bdd0c2f641a03a6731a693e9a2cea8379d3c89ee6"
+    }
+  ]
+}

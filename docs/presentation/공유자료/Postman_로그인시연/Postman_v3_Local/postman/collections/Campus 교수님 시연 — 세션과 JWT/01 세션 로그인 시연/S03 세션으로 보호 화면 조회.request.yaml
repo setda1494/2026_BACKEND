@@ -1,0 +1,19 @@
+$kind: http-request
+description: Authorization 헤더 없이 Cookie jar의 JSESSIONID로 조회한다. 로그인 후 새 CSRF를 받아 로그아웃에 사용한다.
+url: "{{base_url}}/profile"
+method: GET
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 200", () => pm.response.to.have.status(200));
+      const match=pm.response.text().match(/name="_csrf"\s+value="([^"]+)"/);
+      pm.test("CSRF hidden 필드", () => pm.expect(Boolean(match)).to.eql(true));
+      if(match) pm.environment.set("csrf_token",match[1].replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'"));
+      pm.test("프로필 화면",()=>pm.expect(pm.response.text()).to.include("내 프로필"));
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: false
+order: 3000

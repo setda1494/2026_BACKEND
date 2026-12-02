@@ -1,0 +1,19 @@
+$kind: http-request
+description: 등록·수정 없이 기존 일정만 읽는다. 데이터가 없는 빈 배열도 정상이다.
+url: "{{base_url}}/api/calendar/events?start={{range_start}}&end={{range_end}}"
+method: GET
+queryParams:
+  start: "{{range_start}}"
+  end: "{{range_end}}"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 200", () => pm.response.to.have.status(200));
+      pm.test("일정 배열",()=>pm.expect(Array.isArray(pm.response.json())).to.eql(true));
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: false
+order: 4000

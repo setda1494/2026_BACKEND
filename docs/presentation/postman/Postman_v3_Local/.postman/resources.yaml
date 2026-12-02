@@ -1,0 +1,5 @@
+localResources:
+  collections:
+    - ../postman/collections/Campus 교수님 시연 — 세션과 JWT
+  environments:
+    - ../postman/environments/Campus_운영시연.environment.yaml

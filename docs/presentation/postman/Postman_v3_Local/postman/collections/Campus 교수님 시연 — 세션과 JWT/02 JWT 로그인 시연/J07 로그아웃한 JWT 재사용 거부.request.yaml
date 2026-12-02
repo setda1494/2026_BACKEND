@@ -1,0 +1,18 @@
+$kind: http-request
+description: 동일 JWT를 다시 보내 401을 확인한 뒤 환경에서 지운다.
+url: "{{base_url}}/api/auth/me"
+method: GET
+headers:
+  Authorization: Bearer {{revoked_token}}
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 401", () => pm.response.to.have.status(401));
+      pm.environment.unset("revoked_token");
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: true
+order: 7000

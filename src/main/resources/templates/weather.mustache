@@ -1,0 +1,5 @@
+{{>partials/header}}
+<link rel="stylesheet" href="/css/weather.css">
+<div class="page-heading"><div><h1>학교 지역 날씨</h1><p class="muted">오늘부터 일주일까지, 등교 준비를 가볍게.</p></div><a class="button" href="/profile">학교 설정</a></div>
+{{#weather}}{{>partials/weather-widget}}{{/weather}}
+{{>partials/footer}}

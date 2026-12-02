@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /*/*Mngr
+Disallow: /*Mngr
+Disallow: /topLogin
+Disallow: /jwadLogin

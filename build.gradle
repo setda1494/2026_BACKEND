@@ -1,0 +1,56 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '3.5.16'
+    id 'io.spring.dependency-management' version '1.1.7'
+}
+group = 'kr.ac.unilife'
+version = '0.1.0'
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
+repositories { mavenCentral() }
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-mustache'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.springframework.boot:spring-boot-starter-security'
+    implementation 'org.springframework.boot:spring-boot-starter-oauth2-resource-server'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    implementation 'org.springframework.boot:spring-boot-starter-mail'
+    runtimeOnly 'com.h2database:h2'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testImplementation 'org.springframework.security:spring-security-test'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+tasks.named('test') {
+    useJUnitPlatform()
+    systemProperty 'app.calendar.sync-enabled', 'false'
+    systemProperty 'app.calendar.sync-on-startup', 'false'
+}
+
+// Publish only this build's source; never browse the live project or its private runtime files.
+def sourceBundleDirectory = layout.buildDirectory.dir('generated/source-browser')
+tasks.register('bundleSiteSources', Zip) {
+    archiveFileName.set('site-sources.zip')
+    destinationDirectory.set(sourceBundleDirectory)
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+    from(projectDir) {
+        include 'src/main/java/**/*.java', 'src/test/java/**/*.java'
+        include 'src/main/resources/templates/**/*.mustache'
+        include 'src/main/resources/static/css/**/*.css', 'src/main/resources/static/js/**/*.js'
+        include 'src/main/resources/static/js/**/*.json', 'src/main/resources/static/js/**/*.md'
+        include 'src/main/resources/application*.properties', 'src/main/resources/university-catalog.csv'
+        include 'src/test/js/**/*.cjs', 'src/test/python/**/*.py'
+        include 'scripts/*.py', 'scripts/*.sh', 'scripts/*.gradle', 'scripts/*.cjs'
+        include 'build.gradle', 'settings.gradle', 'gradle.properties', 'gradlew', 'gradlew.bat'
+        include 'gradle/wrapper/gradle-wrapper.properties'
+        exclude '**/.*', '**/__pycache__/**', '**/node_modules/**'
+        eachFile { details ->
+            if (details.file.canonicalFile != details.file.absoluteFile) {
+                throw new GradleException('Source symlinks are not published')
+            }
+        }
+    }
+}
+sourceSets.main.resources.srcDir(sourceBundleDirectory)
+tasks.named('processResources') { dependsOn tasks.named('bundleSiteSources') }

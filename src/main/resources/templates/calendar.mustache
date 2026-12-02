@@ -1,0 +1,24 @@
+{{>partials/header}}
+<meta name="csp-nonce" content="{{calendarStyleNonce}}">
+<link rel="stylesheet" href="/css/calendar.css">
+<script src="/js/vendor/fullcalendar-6.1.20.min.js" defer></script><script src="/js/vendor/fullcalendar-ko-6.1.20.min.js" defer></script>
+<script src="/js/vendor/luxon-3.7.2.min.js" defer></script><script src="/js/vendor/fullcalendar-luxon3-6.1.20.min.js" defer></script><script src="/js/calendar.js" defer></script>
+<div class="page-heading"><div><h1>통합 캘린더</h1><p class="muted">학교의 중요한 날부터 나의 한 주까지, 함께 확인해요.</p></div><a class="button primary" href="/items/new?kind=EVENT">개인 일정 등록</a></div>
+{{#school}}{{>partials/calendar-school}}{{/school}}
+<section class="panel calendar-panel" aria-label="통합 일정">
+<p class="muted">Asia/Seoul · 날짜를 누르면 개인 일정을 등록할 수 있어요. 일정을 누르면 상세 정보와 수정 화면을 확인할 수 있습니다.</p>
+{{#holidayStatus}}<p class="muted" data-holiday-status>{{label}}</p>{{/holidayStatus}}
+<nav class="calendar-filters" aria-label="일정 종류">{{#filters}}<a class="button" href="/calendar?month={{month}}&amp;filter={{value}}" {{#active}}aria-current="page"{{/active}}>{{label}}</a>{{/filters}}</nav>
+<div id="full-calendar" data-calendar-month="{{month}}" data-calendar-filter="{{filter}}" hidden></div>
+<p data-calendar-status class="muted" role="status" aria-live="polite"></p><button type="button" data-calendar-retry hidden>일정 다시 불러오기</button>
+
+<div data-calendar-fallback>
+<div class="calendar-toolbar"><div class="calendar-month-nav"><a class="button" href="/calendar?month={{previousMonth}}&amp;filter={{filter}}" aria-label="이전 달">이전</a><h2 id="calendar-month">{{monthLabel}}</h2><a class="button" href="/calendar?month={{nextMonth}}&amp;filter={{filter}}" aria-label="다음 달">다음</a><a class="button" href="/calendar?month={{todayMonth}}&amp;filter={{filter}}">이번 달</a></div><form method="get" action="/calendar" class="calendar-month-form"><label for="calendar-month-input">월 선택</label><input id="calendar-month-input" name="month" type="month" min="1900-01" max="2100-12" value="{{month}}" required><input type="hidden" name="filter" value="{{filter}}"><button type="submit">이동</button></form></div>
+
+<p class="muted calendar-caption">{{eventCount}}개 일정 · 수업은 등록한 요일마다 표시됩니다. 기간 일정은 마지막 날까지 표시됩니다.</p>
+{{^hasEvents}}<p class="calendar-empty" role="status">이 달에 표시할 일정이 없어요. 다른 종류를 선택하거나 개인 일정을 등록해 보세요.</p>{{/hasEvents}}
+<div class="calendar-weekdays" aria-hidden="true"><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span><span>일</span></div>
+<div class="calendar-grid">{{#days}}<section class="calendar-day {{^currentMonth}}calendar-day-outside{{/currentMonth}} {{#today}}calendar-day-today{{/today}}" aria-label="{{date}}"><h3><time datetime="{{date}}" {{#today}}aria-current="date"{{/today}}><span class="calendar-mobile-date">{{date}}</span><span class="calendar-desktop-date">{{day}}</span></time>{{#today}}<span class="calendar-today-label">오늘</span>{{/today}}</h3><ul class="calendar-events">{{#events}}<li class="calendar-event calendar-event-{{type}}"><span class="calendar-event-label">{{typeLabel}} · {{time}}</span><a href="{{url}}">{{title}}</a>{{#description}}<p>{{description}}</p>{{/description}}{{#official}}<small>{{startDate}} ~ {{endDate}} · 공식 출처</small>{{/official}}</li>{{/events}}</ul></section>{{/days}}</div>
+</div></section>
+<dialog id="calendar-detail" aria-labelledby="calendar-detail-title"><div class="calendar-detail-content"><h2 id="calendar-detail-title"></h2><p data-event-kind class="muted"></p><p data-event-time></p><p data-event-description class="calendar-detail-description"></p><div class="actions"><a class="button primary" data-event-link>상세·수정 화면</a><button type="button" data-event-close>닫기</button></div></div></dialog>
+{{>partials/footer}}

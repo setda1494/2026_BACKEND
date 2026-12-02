@@ -1,0 +1,8 @@
+$kind: collection
+description: 2026-12-02 운영 API 기준. 01 세션 → 02 JWT → 03 정리 순서. 업무 데이터 등록·수정·삭제와 메일 발송 요청은 없다. 모든 요청은 자동 리다이렉트 비활성. JWT 요청은 cookie jar 비활성. 환경의 계정 정보는 시연자가 로컬에만 입력한다.
+scripts:
+  - type: http:beforeRequest
+    code: |-
+      const base=pm.environment.get("base_url");
+      if(base!=="https://campus.setda1494.dev") throw new Error("이 컬렉션은 Campus 운영 HTTPS 전용입니다.");
+    language: text/javascript

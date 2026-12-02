@@ -1,0 +1,14 @@
+$kind: http-request
+description: 토큰이 없으면 인증할 수 없다는 것을 확인한다.
+url: "{{base_url}}/api/auth/me"
+method: GET
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: pm.test("HTTP 401", () => pm.response.to.have.status(401));
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: true
+order: 4000

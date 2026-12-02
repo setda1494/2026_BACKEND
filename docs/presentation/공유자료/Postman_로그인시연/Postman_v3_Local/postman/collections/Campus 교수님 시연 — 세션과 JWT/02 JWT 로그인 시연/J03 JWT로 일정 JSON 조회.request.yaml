@@ -1,0 +1,21 @@
+$kind: http-request
+description: 같은 일정 API를 이번에는 JWT로 읽는다.
+url: "{{base_url}}/api/calendar/events?start={{range_start}}&end={{range_end}}"
+method: GET
+headers:
+  Authorization: Bearer {{access_token}}
+queryParams:
+  start: "{{range_start}}"
+  end: "{{range_end}}"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 200", () => pm.response.to.have.status(200));
+      pm.test("일정 배열",()=>pm.expect(Array.isArray(pm.response.json())).to.eql(true));
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: true
+order: 3000

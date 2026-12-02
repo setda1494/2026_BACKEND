@@ -1,0 +1,20 @@
+$kind: http-request
+description: Cookie jar 없이 Bearer JWT만 전송한다.
+url: "{{base_url}}/api/auth/me"
+method: GET
+headers:
+  Authorization: Bearer {{access_token}}
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test("HTTP 200", () => pm.response.to.have.status(200));
+      const data=pm.response.json();
+      pm.test("JWT 인증",()=>pm.expect(data.authentication).to.eql("JWT"));
+      pm.test("요청한 계정",()=>pm.expect(data.email).to.eql(pm.environment.get("demo_email").trim().toLowerCase()));
+    language: text/javascript
+settings:
+  followRedirects: false
+  disableCookies: true
+order: 2000
